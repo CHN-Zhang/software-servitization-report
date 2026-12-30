@@ -1,0 +1,9 @@
+# Preserve experiment fingerprints and archived files on checkout.
+* -text
+*.py diff=python
+*.zip binary
+*.pdf binary
+*.pptx binary
+*.png binary
+*.pack binary
+*.idx binary

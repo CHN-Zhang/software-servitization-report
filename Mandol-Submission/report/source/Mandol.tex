@@ -1,0 +1,577 @@
+\documentclass[UTF8,12pt,a4paper,fontset=windows]{ctexart}
+\usepackage[margin=23mm,top=25mm,bottom=21mm,headheight=25pt,headsep=8mm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{graphicx,booktabs,tabularx,fancyhdr,amsmath,fvextra}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{navy}{HTML}{163C60}
+\definecolor{jade}{HTML}{006C67}
+\definecolor{muted}{HTML}{465F73}
+\definecolor{light}{HTML}{E2ECF5}
+\definecolor{pale}{HTML}{E2F4F0}
+\definecolor{ink}{HTML}{172532}
+\usepackage[unicode,colorlinks,linkcolor=navy,urlcolor=jade]{hyperref}
+\hypersetup{pdftitle={Mandol 超长记忆增强：系统分析、设计与实验报告},pdfauthor={张高翔}}
+\setCJKsansfont[BoldFont=Microsoft YaHei Bold]{Microsoft YaHei}
+\setmonofont{Consolas}
+\linespread{1.38}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{3em}
+\pagestyle{fancy}\fancyhf{}\fancyfoot[C]{\small\color{muted}\thepage}
+\newcommand{\groupname}{}
+\fancyhead[L]{\small\sffamily\bfseries\color{navy}Mandol\quad 超长记忆增强}
+\fancyhead[R]{\small\sffamily\color{jade}\groupname}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{light}\rule{\headwidth}{.9pt}\hss}}
+\newcommand{\chap}[3]{\clearpage\renewcommand{\groupname}{#1}\phantomsection\pdfbookmark[2]{#2　#3}{p#2}\label{sec:#2}\noindent{\sffamily\bfseries\fontsize{19}{26}\selectfont\color{jade}#2\quad\color{navy}#3}\par\vspace{6pt}}
+\newcommand{\sub}[1]{\par\vspace{6pt}\noindent{\sffamily\bfseries\large\color{jade}#1}\par\nobreak}
+\newcommand{\capx}[1]{\par\noindent{\small\sffamily\color{muted}#1}\par}
+\newcommand{\id}[1]{\texttt{\color{navy}\detokenize{#1}}}
+\newcommand{\tab}[2]{\par\begingroup\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.48}\arrayrulecolor{navy}\noindent\begin{tabularx}{\linewidth}{@{\hspace{3pt}}#1@{\hspace{3pt}}}\toprule\rowcolor{light}#2\\\bottomrule\end{tabularx}\par\endgroup}
+\DefineVerbatimEnvironment{code}{Verbatim}{fontsize=\small,breaklines=true,frame=leftline,rulecolor=\color{jade},formatcom=\color{navy},framesep=3mm,xleftmargin=4mm}
+\newcommand{\fig}[2]{\par\vspace{4pt}\noindent\includegraphics[width=\linewidth,trim=144 190 144 352,clip]{#1.png}\par\nopagebreak\noindent{\small\sffamily\color{muted}#2}\par\vspace{4pt}}
+\newcommand{\key}[1]{{\sffamily\bfseries\color{jade}#1}}
+\begin{document}
+\color{ink}
+\thispagestyle{empty}
+\vspace*{15mm}
+\begingroup\centering
+\noindent{\sffamily\large\color{jade}面向对象程序设计\quad 课程大作业\quad 方向 2.3}\par
+\vspace{4mm}
+\noindent{\sffamily\bfseries\fontsize{32}{42}\selectfont\color{navy}Mandol 超长记忆增强}\par
+\noindent{\sffamily\LARGE\color{navy}系统分析、设计与实验报告}\par
+\vspace{7mm}
+\noindent{\large 张高翔\qquad 2024K8009915030}\par
+\endgroup
+\vspace{10mm}
+\sub{摘要}
+原版 Mandol 由分层构建器直接组织摘要去重。我保留原有会话摘要入口，把去重判断交给可替换的策略对象，并沿两条路径扩展系统。\key{事实路径}将每条事实绑定到原文，按环境和日期组织版本。\key{摘要路径}逐一核对组员，再按预算调用模型。常规写入时只复查受新记录影响的候选，达到压力阈值后再扩大检查范围。最后由可选的冷热分层控制热层正文规模。
+\sub{改进效果与代价（独立实验）}
+\tab{p{29mm}p{53mm}X}{实验 & 主要变化 & 开销与局限\\\midrule
+配置问答 & 准确率从 47.08\% 提高到 \key{74.38\%}，多答对 131 项 & 逻辑 Token 增加 52.7\%，历史值仅答对 23/120 项\\
+摘要合并 & 相比原版开启去重，误合并从 40 对降到 \key{0 对} & 漏合并 10 对，均涉及环境别名\\
+连续访问 & 稳定热点下，模型复核从 860 次降到 \key{122 次} & 另启用 LFU 后热层峰值为 4,096 字符，读取 P95 达到 75.37 毫秒}
+\vspace{5mm}
+\clearpage\thispagestyle{empty}\pdfbookmark[1]{目录}{contents}
+\begingroup\setlength{\parskip}{0pt}
+\noindent{\sffamily\bfseries\color{navy}\LARGE 目录\hfill\small Mandol 超长记忆增强}\par
+\noindent{\color{jade}\rule{\linewidth}{1pt}}\par
+\small\linespread{1.02}\selectfont
+\vspace{4pt}\noindent{\sffamily\large\bfseries\color{jade}一　系统分析与需求}\par
+\noindent\hspace{6mm}\hyperref[sec:1.1]{\makebox[13mm][l]{\sffamily 1.1}问题定义与需求分析}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:1.1}\par
+\noindent\hspace{6mm}\hyperref[sec:1.2]{\makebox[13mm][l]{\sffamily 1.2}原版调用链与扩展位置}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:1.2}\par
+\noindent\hspace{6mm}\hyperref[sec:1.3]{\makebox[13mm][l]{\sffamily 1.3}重构前后的职责迁移}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:1.3}\par
+\noindent\hspace{6mm}\hyperref[sec:1.4]{\makebox[13mm][l]{\sffamily 1.4}本次工作的范围与代码变更}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:1.4}\par
+\noindent\hspace{6mm}\hyperref[sec:1.5]{\makebox[13mm][l]{\sffamily 1.5}同一个连接池，五条记录该如何保留}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:1.5}\par
+\vspace{4pt}\noindent{\sffamily\large\bfseries\color{jade}二　核心改进与实现}\par
+\noindent\hspace{6mm}\hyperref[sec:2.1]{\makebox[13mm][l]{\sffamily 2.1}保留摘要入口，增加混合事实抽取}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:2.1}\par
+\noindent\hspace{6mm}\hyperref[sec:2.2]{\makebox[13mm][l]{\sffamily 2.2}改进一：把事实绑定到可核验的原文}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:2.2}\par
+\noindent\hspace{6mm}\hyperref[sec:2.3]{\makebox[13mm][l]{\sffamily 2.3}事实合并、版本选择与 L2 聚合}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:2.3}\par
+\noindent\hspace{6mm}\hyperref[sec:2.4]{\makebox[13mm][l]{\sffamily 2.4}从内置去重到可替换的策略接口}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:2.4}\par
+\noindent\hspace{6mm}\hyperref[sec:2.5]{\makebox[13mm][l]{\sffamily 2.5}改进二：按整组兼容性决定是否合并}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:2.5}\par
+\noindent\hspace{6mm}\hyperref[sec:2.6]{\makebox[13mm][l]{\sffamily 2.6}自适应合并的触发条件与调用顺序}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:2.6}\par
+\noindent\hspace{6mm}\hyperref[sec:2.7]{\makebox[13mm][l]{\sffamily 2.7}改进三：用增量索引减少跨批次复核}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:2.7}\par
+\noindent\hspace{6mm}\hyperref[sec:2.8]{\makebox[13mm][l]{\sffamily 2.8}冷热分层与替换算法}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:2.8}\par
+\noindent\hspace{6mm}\hyperref[sec:2.9]{\makebox[13mm][l]{\sffamily 2.9}设计取舍与扩展成本}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:2.9}\par
+\noindent\hspace{6mm}\hyperref[sec:2.10]{\makebox[13mm][l]{\sffamily 2.10}从一次配置变更看对象之间的分工}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:2.10}\par
+\vspace{4pt}\noindent{\sffamily\large\bfseries\color{jade}三　方案迭代与验证}\par
+\noindent\hspace{6mm}\hyperref[sec:3.1]{\makebox[13mm][l]{\sffamily 3.1}方案迭代与大模型辅助说明}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:3.1}\par
+\noindent\hspace{6mm}\hyperref[sec:3.2]{\makebox[13mm][l]{\sffamily 3.2}测试设计与实验条件}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:3.2}\par
+\noindent\hspace{6mm}\hyperref[sec:3.3]{\makebox[13mm][l]{\sffamily 3.3}对照条件与结论边界}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:3.3}\par
+\vspace{4pt}\noindent{\sffamily\large\bfseries\color{jade}四　实验结果与分析}\par
+\noindent\hspace{6mm}\hyperref[sec:4.1]{\makebox[13mm][l]{\sffamily 4.1}实验 A：记忆表示对问答的影响}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:4.1}\par
+\noindent\hspace{6mm}\hyperref[sec:4.2]{\makebox[13mm][l]{\sffamily 4.2}实验 A：抽取方式与证据层次的消融}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:4.2}\par
+\noindent\hspace{6mm}\hyperref[sec:4.3]{\makebox[13mm][l]{\sffamily 4.3}实验 B：摘要合并的两种错误}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:4.3}\par
+\noindent\hspace{6mm}\hyperref[sec:4.4]{\makebox[13mm][l]{\sffamily 4.4}实验 C：复查次数与热层容量}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:4.4}\par
+\noindent\hspace{6mm}\hyperref[sec:4.5]{\makebox[13mm][l]{\sffamily 4.5}实验 C：不同访问模式下的策略选择}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:4.5}\par
+\noindent\hspace{6mm}\hyperref[sec:4.6]{\makebox[13mm][l]{\sffamily 4.6}补充消融：增量索引与动态阈值}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:4.6}\par
+\noindent\hspace{6mm}\hyperref[sec:4.7]{\makebox[13mm][l]{\sffamily 4.7}读取延迟的来源与测量范围}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:4.7}\par
+\noindent\hspace{6mm}\hyperref[sec:4.8]{\makebox[13mm][l]{\sffamily 4.8}在不同约束下如何选择方案}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:4.8}\par
+\vspace{4pt}\noindent{\sffamily\large\bfseries\color{jade}五　结论与复现}\par
+\noindent\hspace{6mm}\hyperref[sec:5.1]{\makebox[13mm][l]{\sffamily 5.1}结论与展望}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:5.1}\par
+\noindent\hspace{6mm}\hyperref[sec:5.2]{\makebox[13mm][l]{\sffamily 5.2}离线复核与专项测试}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:5.2}\par
+\noindent\hspace{6mm}\hyperref[sec:5.3]{\makebox[13mm][l]{\sffamily 5.3}重放实验与原版基线}\hspace{4mm}{\color{muted}\dotfill}\hspace{4mm}\pageref{sec:5.3}\par
+\endgroup
+\clearpage\phantomsection\pdfbookmark[1]{一　系统分析与需求}{g1}
+\chap{一　系统分析与需求}{1.1}{问题定义与需求分析}
+原版 Mandol 将原始会话整理为一级记忆，再把多条一级记忆聚合为二级记忆。长期运行时，记录数量增加有两种原因。一种是同一信息被多次写入，另一种是对象的状态确实发生了变化。如果把两者都当成冗余，合并后的内容虽然更短，却可能无法回答历史问题。只要保留全部变更，活跃记录又会持续增长。
+
+我把这个矛盾拆为三个可以独立验证的决定：两条记录是否等价、一个版本在什么条件下有效、正文是否需要继续常驻。它们有不同的输入，也有不同的失败后果。尤其是归档只改变正文的存放位置，不能替代对事实是否等价的判断。
+\sub{需求与验收条件}
+\tab{p{28mm}XX}{需求 & 需要维持的约束 & 验证方法\\\midrule
+版本可追溯 & 环境隔离，计划不覆盖已生效状态，历史仍有来源 & 按日期查询，交叉检查当前值、历史值和待实施计划\\
+安全去重 & 不丢失输入来源，不把冲突信息并为同一事实 & 分开统计误合并、漏合并和无效输出\\
+控制热层 & 开启分层时正文总长度不超过预算，冷记录仍可访问 & 检查每批写入后的峰值、读回与超长记录\\
+兼容已有调用 & 默认摘要路径可用，旧策略仍能返回列表 & 运行原入口、插件与异常分支的回归测试}
+\sub{实验范围}
+实现集中在分层构建器及其协作对象中。实验 A 从原始对话开始，实验 B 单独给出摘要对，实验 C 从连续的一级记忆写入开始。三者分别定位构建、判定和访问问题，未把三个最优结果拼成一个端到端系统指标。
+
+\chap{一　系统分析与需求}{1.2}{原版调用链与扩展位置}
+对照版本固定为 \id{6d7af4f}。我先从会话写入入口追踪调用，再回到配置对象确认实际启用的分支。这里容易产生一个误判：源码中有模型去重方法，并不意味着默认运行时一定会调用它。是否启用去重直接决定了实验对照的含义。
+\fig{4}{图 1\quad 原版核心对象与调用关系。中间为分层构建器，两侧列出入口、结果类型和外部依赖。}
+\sub{一次构建经过哪些对象}
+\id{MemoryOrchestrator} 可以从原始单元发起处理，\id{HighLevelMemoryBuilder} 则可接收已经形成的 L0 单元。分层构建器从会话提取事件或知识摘要，按配置决定是否去重，再聚合 L2。用于接入语义系统的结果仍要保留来源编号，因此不能只把改写后的正文当作输出。
+\sub{为什么在构建器内扩展}
+启用原生去重时，构建器按类型整理摘要、准备提示词、请求模型并解析分组。每条摘要进入去重提示的正文只取前 500 个字符。若关键差异落在截断位置之后，判定所见的信息就不完整。即使提高检索排名，后续检索器也无法从已经丢失的正文中恢复差异。因此我把语义判断放在聚合之前，把热层管理放在合并之后，保留已有检索入口。
+
+\chap{一　系统分析与需求}{1.3}{重构前后的职责迁移}
+\fig{5}{图 2\quad 当前版本的对象关系。青绿色加粗边框标出新增或修改的类。}
+\sub{职责如何迁移}
+\tab{p{25mm}p{49mm}X}{处理阶段 & 原版组织方式 & 当前版本的实现\\\midrule
+L1 生成 & 模型概括事件与知识 & 保留默认摘要，增加三种事实抽取模式\\
+合并判断 & 构建器直接组织模型分组 & 事实按字段严格合并，摘要委托策略对象\\
+L2 聚合 & 模型综合多条摘要 & 新增主题记忆，版本选择和解释分开执行\\
+空间管理 & 未对这批活跃正文设置硬上限 & 窗口保存状态，可选缓存负责归档与回填}
+\sub{继承、组合与多态的选择}
+事实记录仍需要一级记忆的编号、正文和元数据，因此沿用结果类型并扩展来源字段。合并算法有不同的判断规则，通过协议接入构建器。缓存则持有跨批次状态，生命周期与单次判断不同，适合由构建器组合使用。这样，关闭缓存不会改变摘要的等价定义，替换策略也不需要重新实现数据抽取。
+
+\chap{一　系统分析与需求}{1.4}{本次工作的范围与代码变更}
+我沿用 Mandol 的会话、分层构建和存储入口，主要改动集中在三个决定上：什么信息可以合并，何时重新判断旧记录，以及哪些正文应当留在热层。下表按原有文件列出接入位置，新增实现单独统计。
+\sub{原有文件中的改动}
+\tab{Xrr}{文件与职责 & 新增行 & 删除行\\\midrule
+\id{hierarchical_builder.py}　构建与策略调度 & 329 & 36\\
+\id{high_level_memory.py}　高层记忆接口 & 154 & 11\\
+\id{orchestrator.py}　流程与参数传递 & 74 & 18\\
+\id{__init__.py}　对外导出 & 10 & 0\\
+\rowcolor{pale}合计 & 567 & 65}
+\sub{新增文件与验证工作}
+\tab{Xrr}{相对基线新增的 Python 文件 & 文件数 & 行数\\\midrule
+实现与原型（src） & 19 & 3,125\\
+测试（tests） & 15 & 1,343\\
+使用示例（examples） & 8 & 458}
+另在课程实验目录中选取了 5 个脚本，共 861 行，负责组织对照实验和记录结果。它们独立于上表中的 Mandol 仓库。
+\sub{如何理解这些数字}
+统计以提交 \id{6d7af4f} 为基线。原文件采用 Git 的增删行统计，新增文件按统计时尚未跟踪的文件清点，含注释、空行与探索性原型。行数说明改动分布，不能直接折算为个人手写量或最终运行路径的规模。第 3.1 节说明了开发工具参与的环节。
+\chap{一　系统分析与需求}{1.5}{同一个连接池，五条记录该如何保留}
+\sub{从查询倒推保存条件}
+假设我在维护一个支付服务。3 月底排查故障时，我想知道 3 月 10 日生产环境的连接池上限。如果系统只保留最新的一条消息，我可能会读到下个版本的计划值。要答对这个问题，系统需要区分环境、时间和生效状态。
+\capx{下表为解释需求而构造的设计示例，处理方式表示预期行为，不计入实验得分。}
+\tab{p{19mm}p{58mm}X}{日期 & 对话中的信息 & 需要保留的区别\\\midrule
+3 月 1 日 & 生产环境连接池上限为 100 & 建立生产环境的初始记录。\\
+3 月 3 日 & 测试环境上限为 50 & 单独保存，测试值不能覆盖生产值。\\
+3 月 8 日 & 再次确认生产上限为 100 & 可归为同一事实，保留两次确认的来源。\\
+3 月 15 日 & 生产上限已调整为 200 & 保存版本变化，让早期记录仍然可查。\\
+3 月 20 日 & 计划把生产上限提高到 300 & 标记为计划，不提前替换生效值。}
+\sub{三种判断分别解决什么问题}
+\key{内容是否重复。}3 月 8 日的确认没有改变配置，却增加了证据。合并时可以减少重复正文，但应保留来源，便于检查两次确认的原文。
+
+\key{旧值是否仍然有用。}查询 3 月 10 日应得到 100，查询 3 月底的生效值应得到 200。环境相同、时间不同的两条记录共同构成变化过程。第 4.1 节中历史值只答对 23/120 项，说明保存版本后，问答环节仍可能选错。
+
+\key{正文是否应当常驻。}如果很少查询 3 月初的状态，启用冷热分层时可以把较少访问的摘要移出热层。查询旧配置时还要能找回证据。这里描述的是摘要的驻留选择，事实版本和摘要缓存走不同的实现路径。
+\clearpage\phantomsection\pdfbookmark[1]{二　核心改进与实现}{g2}
+\chap{二　核心改进与实现}{2.1}{保留摘要入口，增加混合事实抽取}
+\fig{6}{图 3\quad 两条路径共用抽取、合并、聚合三个阶段，各自采用不同的中间表示。}
+\sub{路径选择与模型调用}
+\id{fact_mode} 默认为 \id{off}。切换到事实路径以后，\id{rules} 只使用规则，\id{model} 直接使用模型提取，\id{hybrid} 则在规则未命中时调用模型。下面是候选生成函数的前半段。
+\begin{code}
+def candidates(builder, text):
+    row = rule(text)
+    mode = builder.config.fact_mode
+    if row and mode != "model":
+        return [row], "rules"
+    if mode == "rules":
+        return [], "unparsed"
+\end{code}
+前两个返回分支决定了模型调用的范围。混合模式可以省去格式稳定的分句所需的调用，但也存在一个限制：规则如果错误命中，模型没有机会主动纠正。因而规则结果和模型结果都要接受原文校验。缺少依据或无法解析的片段保留明确状态，避免把猜测写成有效事实。
+
+\chap{二　核心改进与实现}{2.2}{改进一：把事实绑定到可核验的原文}
+\sub{从整段摘要追踪到具体引文}
+原版一级摘要保存了来源编号。编号能说明内容来自哪条消息，但在同一条消息包含多个陈述时，仍需逐句确认某个数值的依据。当前事实路径把证据记录在分句层面。抽取器先用 \id{EvidenceRef.locate} 定位引文，再把模型或规则生成的候选与这段原文核对。后续合并只接受能通过验证的事实对象。
+\sub{抽取时检查字段，合并前复查对象}
+\tab{p{29mm}XX}{检查位置 & 当前实现 & 拦截的错误\\\midrule
+分句定位 & 留下原始编号、字符范围与引文 & 有抽取结果却无法定位对应原话\\
+候选校验 & 检查环境、数值边界及更新标记 & 忽略环境条件或只截取数字的一部分\\
+对象验证 & 对照作用域、序列化正文与证据集合 & 跨项目混用、正文与元数据不一致\\
+版本聚合 & 区分已断言、待实施及未解析记录 & 用未生效陈述覆盖有效状态}
+\sub{为什么在合并之前再次验证}
+下面摘录 \id{atomic_memory.py} 的 \id{validate}。其中 \id{refs} 是从记录元数据恢复的证据列表。即使编号存在，引用的内容仍可能在传递或重载时发生变化。
+\begin{code}
+if (item["scope"] != scope or encode(item) != record.content or not refs
+        or set(record.source_unit_uids) != {r.source_uid for r in refs}
+        or not all(r.verify(record._sources) for r in refs)):
+    raise ValueError("invalid atomic evidence or scope")
+\end{code}
+\key{验证边界}\quad 校验能够发现证据缺失和对象被改写，却不能保证问答器选对版本。实验 A 中，加入 L2 后历史值从 4 项提高到 23 项，仍有 97 项未答对。为此需要把证据完整性和回答正确性分别测试。
+\chap{二　核心改进与实现}{2.3}{事实合并、版本选择与 L2 聚合}
+\fig{9}{图 4\quad 事实对象继承结果字段，主题记忆将版本查询交给 VersionManager。}
+\sub{什么情况下允许折叠事实}
+\id{merge_atoms} 先验证记录和作用域。只有状态为已断言且具有日期的事实才进入严格分组。分组键除规范化后的主张外，还包含原因、观测信息和来源类型。其他记录默认以自身编号区分。若配置了复核器，只有明确接受才允许折叠，调用出错、预算用尽或拒绝都保留原记录。
+\sub{写入时间与生效时间}
+\id{TopicMemory} 按主体、属性和环境整理事实，构造带截止日期的查询上下文。版本管理器选择有效事实，再根据不同取值的数量返回已知、未知或冲突状态。没有明确依据时不把观察时间直接当作生效日期。待实施计划单列，避免通过“最后写入者胜出”覆盖正式状态。
+\sub{结构化结果与解释}
+结果包含主题、历史、计划、更新关系和未解析编号。启用 \id{fact_l2_insights} 时，模型解释和审计信息另存。实验 A 将这些内容交给问答器阅读，问答器并未对每一个问题直接调用版本查询接口。因此，结构化记录存在与最终答案正确需要分别验证。
+
+\chap{二　核心改进与实现}{2.4}{从内置去重到可替换的策略接口}
+\fig{12}{图 5\quad 两种协议的依赖范围不同。新策略按结果协议返回，旧策略仍可读取构建器状态。}
+\sub{为什么保留两个入口}
+简单去重算法只需要配置、记录与提示词。自适应算法还要访问会话窗口和缓存。强制全部插件依赖构建器会扩大依赖范围，一次性删除旧入口又会破坏已有实现。当前分派器优先使用新协议，并在边界统一返回类型。
+\begin{code}
+    result = strategy.merge_result(builder.config,
+                                   copy.deepcopy(originals), prompt)
+    if not isinstance(result, MergeResult):
+        raise TypeError("merge_result must return MergeResult")
+    return result
+\end{code}
+\noindent{\small 上段摘录自新接口分支，为便于排版调整了换行。}
+
+旧接口若返回记录列表，适配代码同时收集审计信息，再封装为 \id{MergeResult}。副本隔离了插件对输入对象的修改，但不能保证输出语义正确。自定义策略还需通过来源校验，核对原始编号的去向、目标记录与证据集合。无效输出在进入二级聚合之前被拦截。
+
+\chap{二　核心改进与实现}{2.5}{改进二：按整组兼容性决定是否合并}
+\sub{从一次模型分组改为分阶段判断}
+原版开启去重后由模型直接给出分组。新版的混合策略先用来源信息缩小候选范围，再把判断分为可直接确认、必须保留和需要模型复核三类。模型只处理尚不确定的等价关系。这样，确定性检查可以在发起请求之前拦截不兼容的记录。
+\tab{p{28mm}XX}{阶段 & 代码中的判断 & 对结果的影响\\\midrule
+候选生成 & 用事件或同会话来源构造索引键 & 仅对共享候选键的组继续判断\\
+兼容性检查 & 逐一核对组员的来源、日期和关键标记 & 任一组员不兼容，就放弃加入该组\\
+直接判定 & 比较完整正文或匹配受支持的配置格式 & 明确等价的记录免去模型复核\\
+整组复核 & 先估计待复核数量，再检查剩余调用额度 & 预算不足时跳过整组，避免只检查部分成员\\
+结果记录 & 将输入编号直接映射到代表项，合并来源 & 保留判断历史，便于查找原始记录}
+\sub{为何先检查预算，再请求模型}
+\id{_BatchJudge.group_score} 先完成本地判断，再处理剩余组员。假如只复核部分成员就接受整组，结果会随预算耗尽的位置变化。当前实现对加入该组采用一致的接受条件。
+\begin{code}
+if self.calls + len(reviews) > self.config.merge_max_model_calls:
+    self.errors.add("MODEL_BUDGET_EXCEEDED")
+    self.skipped_groups += 1
+    return None
+if not all(self.accepts(member, record) for member in reviews):
+    return None
+\end{code}
+\key{实验 B 的对照}\quad 相比云端模型策略，混合策略在本批样本中把调用次数从 59 次降至 20 次，漏合并从 11 对降至 10 对。两者均未误合并。这个比较反映完整策略的差异，无法单独分离预算检查的贡献。
+\chap{二　核心改进与实现}{2.6}{自适应合并的触发条件与调用顺序}
+\par\noindent\begin{tikzpicture}[
+  x=1mm,y=-1mm,font=\sffamily\small,text=navy,
+  actor/.style={draw=navy,fill=light,minimum height=10mm,inner sep=1mm,font=\ttfamily\footnotesize\bfseries},
+  call/.style={draw=navy,line width=.8pt,-{Stealth[length=2.3mm]}},
+  reply/.style={call,dashed,draw=jade},
+  tag/.style={midway,above,fill=white,inner sep=1.2pt,font=\footnotesize}]
+  \path[use as bounding box] (0,0) rectangle (163,91);
+  \foreach \x in {18,59,101,143}
+    \draw[muted!60,densely dotted] (\x,10) -- (\x,90);
+  \node[actor,minimum width=35mm] at (18,5) {execute\_strategy};
+  \node[actor,minimum width=36mm,draw=jade,fill=pale] at (59,5) {AdaptiveHybrid};
+  \node[actor,minimum width=34mm] at (101,5) {SummaryCache};
+  \node[actor,minimum width=40mm] at (143,5) {GradedMergeStrategy};
+  \draw[call] (18,19) -- node[tag]{\texttt{merge(...)}} (59,19);
+  \draw[call] (59,28) -- node[tag]{\texttt{load(key)}} (101,28);
+  \draw[reply] (101,37) -- node[tag,text=jade]{状态、统计与版本号} (59,37);
+  \node[draw=jade!65,fill=pale,rounded corners=1pt,font=\footnotesize] at (59,44)
+    {核对编号，按占用率确定复查范围};
+  \draw[call] (59,53) -- node[tag]{\texttt{merge\_result(...)}} (143,53);
+  \draw[reply] (143,62) -- node[tag,text=jade]{合并记录与审计信息（含 \texttt{uid\_map}）} (59,62);
+  \draw[call] (59,71) -- node[tag]{\texttt{save(key, ...)}} (101,71);
+  \draw[reply] (101,80) -- node[tag,text=jade]{热层记录与替换详情} (59,80);
+  \draw[reply] (59,89) -- node[tag,text=jade]{\texttt{MergeResult}} (18,89);
+\end{tikzpicture}\par\nopagebreak
+\noindent{\small\sffamily\color{muted}图 6\quad 启用缓存时的写入时序。实线为调用，虚线为返回。}\par\vspace{4pt}
+\sub{从单批复核改到跨批次维护}
+自适应策略在会话锁内读取状态。启用缓存时直接调用 \id{cache.load(key)}，未启用时访问会话窗口。键由项目作用域和会话编号组成。先前见过的编号如果对应不同正文，系统拒绝这次写入，避免将编号重用误认为同一条观察。
+
+设进入复查之前的正文总长度为 $S$，配置上限为 $B$，占用率为 $r=S/B$。普通状态下只比较涉及新记录的候选。首次达到 $r\geq0.80$ 时复查整个窗口，同时允许更积极的候选筛选。复查后占用率低于 $0.65$ 才解除压力。若上次复查没有完成，后续批次仍可重试。
+\sub{两个独立的控制点}
+复查只能消除可合并的冗余。关闭缓存时，即使超过 $B$ 也不会为了满足预算而删除冲突记录。开启缓存后，策略在获得来源映射后调用保存接口，由缓存决定哪些正文需要归档。实验 C 分步打开这两项功能。
+
+\chap{二　核心改进与实现}{2.7}{改进三：用增量索引减少跨批次复核}
+\sub{哪些旧记录仍然需要参与比较}
+普通混合策略每批重新接收已有记录与新增记录。两条旧记录即使早已完成判断，仍可能在下一批进入同一候选池。我的改动是把上一批已处理的编号集合传给合并策略，让它在遍历时区分本批有变化的组和没有变化的组。
+
+\id{GradedMergeStrategy.merge_result} 按正文长度降序、编号升序处理输入。由于新旧记录会交错出现，只检查新增记录会漏掉排在它之后的旧记录。为此维护两个索引，分别指向全部候选组和本批发生变化的组。
+\begin{code}
+pool = changed_index if record.unit_uid in settled else index
+candidates = {idx for key in keys for idx in pool.get(key, ())}
+\end{code}
+\id{settled} 中的记录只查变化索引。新记录仍查完整索引，它一旦加入旧组，该组也进入变化索引。全量复查时传入空集合，让全部输入重新使用完整索引。若大量记录共享同一候选键，组内比较仍可能很多，不能据此声称计算复杂度已降为线性。
+\sub{把复查参数和常驻空间限制分开测量}
+下面选取实验 C 中关闭冷热分层的结果。三种访问负载下，表内四项统计在对应配置上均一致。这里的容量参数只用于判断压力。
+\tab{Xrrrr}{合并配置 & 复核次数 & 漏合并 & 误合并 & 峰值字符\\\midrule
+普通混合，两档相同 & 860 & 40 & 0 & 49,752\\
+\rowcolor{pale}自适应，4,096 字符 & 122 & 2 & 0 & 47,883\\
+自适应，16,384 字符 & 130 & 10 & 0 & 47,883}
+两档自适应配置都只触发了一次全量复查。较小的容量参数使窗口更早进入压力状态，改变了后续批次使用的候选阈值。两组最终峰值相同，说明只调复查参数并不能把常驻正文限制在预算内。下一节讨论如何通过缓存落实硬上限。
+\chap{二　核心改进与实现}{2.8}{冷热分层与替换算法}
+\sub{热层上限究竟约束什么}
+令 $H$ 为当前常驻记录集合。启用缓存时，保存后要求
+\[
+   \sum_{x\in H}\operatorname{len}(x.\mathrm{content}) \le B .
+\]
+这里度量的是正文字符数。别名表、访问统计、SQLite 文件、序列化对象和检索索引都没有计入 $B$。单条记录比预算更长时，仍可从冷层读取完整正文，但不能把它强行回填到热层。
+\sub{三种替换方法}
+\tab{p{25mm}XX}{方法 & 常驻决策 & 代价与风险\\\midrule
+LRU & 在普通候选中优先移出最久未访问的记录 & 顺序扫描可能挤出原来的热点\\
+LFU & 优先移出完整读取次数较少的记录，同频时参考最近访问 & 历史高频项不易随负载迁移退出\\
+Rebuild & 到达重构条件后对冷热记录一起排序并重新选择常驻项 & 需扫描冷记录并排序，可恢复过去移出的记录}
+实际实现还优先考虑单条长度是否可容纳、本次回填目标及本批新写入项。重构策略以完整读取次数 $h$ 和距上次访问的逻辑时钟差 $a$ 计算
+\[
+             s(h,a)=\frac{1+\log_2(1+h)}{1+a/32}.
+\]
+排序时本次回填目标优先于普通分值。候选数为 $N$ 时，排序成本为 $O(N\log N)$，还要另计读库与反序列化。
+\sub{读取为何可能变慢}
+只读摘要可以提前返回。完整读取则要增加访问计数，即使已命中热层也会进入保存路径。因此不能把全部延迟都归因于冷记录未命中。要进一步定位，应分别计时状态加载、候选排序、正文读回和事务提交。
+
+
+\chap{二　核心改进与实现}{2.9}{设计取舍与扩展成本}
+\sub{用一次策略替换检验职责划分}
+如果需要增加一种只在本地运行的复核方式，首先要确定它改变的是候选关系的判断，还是记忆的生命周期。前者可以复用现有构建流程，后者还要决定状态由谁保存、何时失效。两类需求的修改范围不同。
+\tab{p{30mm}XX}{设计原则 & 本次做法 & 仍然存在的约束\\\midrule
+单一职责 & 构建器组织阶段，策略判断合并，缓存维护驻留状态。& 构建器仍需辨别返回形式，并处理部分路径选择。\\
+开闭原则 & 在现有合并接口内可替换判断逻辑，复用上下游流程。& 新增配置名称仍需接入选择入口。跨批次状态需要额外管理。\\
+依赖倒置 & 调用方通过策略约定获取结果，规则路径无须直接请求远程模型。& 自适应流程仍显式区分窗口与缓存，存储替换尚有分支。\\
+接口隔离 & 旧策略只提供合并结果，扩展入口可附带判断依据和统计。& 两种返回约定需要兼容处理，应测试两条入口。}
+\sub{为什么保留旧接口}
+强制所有策略同时生成解释和统计，会让原有实现承担额外工作。我保留原入口，并通过 \id{getattr_static} 检查扩展能力。这样可以逐步迁移，代价是构建器要维护两条调用路径。
+\sub{怎样验证替换是否安全}
+替换策略时，先检查未参与合并的记录及来源是否保留，再检查合并结果是否越过环境和版本边界。涉及缓存时，还要核对重新加载后的别名与正文是否一致。只检查返回类型无法发现这些语义差异。
+\chap{二　核心改进与实现}{2.10}{从一次配置变更看对象之间的分工}
+\sub{谁负责判断两条记录能否合并}
+回到第 1.5 节。3 月 1 日和 3 月 8 日都出现了 100，但相同的数值本身不足以决定合并。若把第二条的环境改成测试环境，即使文本高度相似，也需要分别保留。我的做法是让构建器负责组织输入，由策略检查具体的合并条件。
+\tab{p{28mm}p{55mm}X}{设计考虑 & 对应实现 & 设计带来的约束\\\midrule
+单一职责 & 合并策略判断兼容性，版本管理器按上下文选择记录 & 不用根据访问频率决定一个历史事实是否有效。\\
+多态与依赖倒置 & 分派器优先调用 \id{merge_result}，以 \id{MergeResult} 接收结果 & 新策略要遵守统一的返回约定。旧接口仍需要单独适配。\\
+封装 & 缓存对象维护冷热记录和访问状态 & 调用方无需逐条更新替换顺序，但必须承担状态读写的开销。\\
+组合与扩展 & 在自适应合并的基础上选择是否开启分层 & 可以独立比较合并效果和驻留上限，也增加了需要测试的配置组合。}
+\sub{怎样检验这种划分是否有效}
+如果只改变容量管理方式，我希望问答所需的事实仍可追溯。第 4.4 节中，稳定热点下自适应合并单独运行与叠加 LFU 时，复核次数都为 122，热层峰值却从 47,883 降至 4,096 个字符。两种配置的完整证据可见率也从 85.71\% 变为 85.36\%，因此仍需验证读取路径。
+
+这次重构也有边界。旧策略能访问构建器内部状态，新增策略如果需要跨批次信息，仍要考虑会话隔离和异常恢复。统一结果类型可以拦截格式错误，无法替代对合并语义的测试。
+\clearpage\phantomsection\pdfbookmark[1]{三　方案迭代与验证}{g3}
+\chap{三　方案迭代与验证}{3.1}{方案迭代与大模型辅助说明}
+\sub{从相似度判断转向整组兼容}
+传统规则计算成本低，但文字相似不代表事实相同。Safe V1 收紧条件以后，误合并减少，代价是更多同义内容留在窗口中。我保留两者作为对照，再把混合策略拆成候选筛选、确定性判断和模型复核三个步骤。
+
+这里最容易忽略的是等价判断的传递性。两条具有明确日期的记录可能分别与一条缺少日期的记录相似，但它们之间并不兼容。只检查组内代表项就可能让中间记录把冲突内容连接起来。当前策略要求新记录与每个组员兼容，并在调用前检查整组复核预算。预算不足、任一判断失败或模型异常时，保留独立记录。
+\sub{大模型使用范围与核验过程}
+本项目使用 ChatGPT 和 Codex 辅助阅读代码、整理调用链、讨论接口与替换策略、编写和修改实现及测试、汇总实验结果、起草和排版本报告。实验使用的 Qwen3.8-Flash 负责指定的抽取、复核、解释和问答任务。开发辅助与被测模型分开记录，模型生成的解释不直接作为正确性证据。
+\tab{p{42mm}XX}{待核验的判断 & 核验依据 & 设计或报告中的修正\\\midrule
+来源编号完整就能保证回答正确 & 比对来源、输入证据和逐字段回答 & 分开统计映射完整性、证据可见率和回答准确率\\
+正文变短即可证明节省存储 & 检查序列化结果和冷库文件 & 将热层字符与数据库字节分别列出\\
+摘要合并能解释所有问答增益 & 追踪事实分支和实验入口 & 抽取、合并与访问分别设计对照\\
+缓存启用后仍从窗口取旧状态 & 核对自适应策略实际分支 & 图 6 改为先读缓存，未启用时才读取窗口}
+
+\chap{三　方案迭代与验证}{3.2}{测试设计与实验条件}
+本次整理报告时重新执行了与扩展直接相关的四个测试文件。Python 3.12 环境下，pytest 共执行 53 项，全部通过，用时 39.05 秒。参数化测试按实际运行项统计。这个数字只覆盖所列文件，不代表 Mandol 全仓测试结果。
+\tab{p{68mm}X}{测试文件（Mandol/tests）& 重点检查的失败条件\\\midrule
+\id{test_atomic_pipeline.py} & 非法 JSON、证据缺失、逆序输入、同日冲突、数据库重开与回滚\\
+\id{test_l1_merge_pipeline.py} & 旧接口兼容、插件输出无效、候选索引与穷举不一致\\
+\id{test_l1_merge_extended.py} & 日期缺失形成错误连接、数值冲突、外部模型异常与配置泄漏\\
+\id{test_adaptive_hybrid.py} & 压力解除、复查重试、跨会话隔离、超长记录与冷层恢复}
+\sub{正式实验如何控制变量}
+正式结果沿用项目保存的模型响应和汇总表，本次没有重新请求远程模型。A、B 的对照源码由 Git 从 \id{6d7af4f} 导出，通过隔离进程载入。正式种子为 20270117。实验 A 的构建与问答温度设为 0，使用同一模型适配器，关闭向外部语义系统写入。每组事实记忆使用独立数据库，避免跨组泄漏。
+
+实验 B 给新版提供来源身份与统一发布事件信息，不把等价标签交给策略。实验 C 则重放一级记录，统一使用 BM25 检索。三组实验均使用合成数据。逻辑调用次数和 Token 按各方法独立运行计量，相同提示可以复用已有响应，表中数据不能直接作为实际账单。
+\sub{为什么保留失败项}
+问答时同时检查类型和值。无效输出不从分母剔除。合并时额外记录格式错误，避免把无法解析的输出计为安全拒绝。回归测试确认程序能处理异常，正式实验则衡量在规定输入分布下错误发生了多少次。
+
+\chap{三　方案迭代与验证}{3.3}{对照条件与结论边界}
+\sub{三个实验分别能回答什么}
+\tab{p{17mm}XX}{实验 & 保持一致的条件 & 同时变化的因素\\\midrule
+A & 同一组会话、问题和评分规则。 & 原版使用自然语言摘要，新版使用结构化事实。证据内容、长度与组织方式一起变化。\\
+B & 同一批待合并记录和关系标签。 & 新版获得对象、范围和事件字段，原版按原生摘要接口处理。\\
+C & 在同一访问序列内比较各配置。 & 开启冷热分层还会改变正文获取和状态维护成本。}
+\sub{实验 B 的元数据来自哪里}
+新版按输入模板识别镜像服务，其他情况沿用用例中的服务名作为 \id{subject_id}，并为范围与发布事件填写 \id{scope_id} 和 \id{event_id}。这些字段没有直接给出两条记录是否应合并，却能帮助策略排除跨对象的候选。实际部署时，字段缺失或识别错误都可能削弱这项优势。
+原版保留原有提示词和返回协议，去重温度为 0.1。新版采用不同的复核接口和输入字段。两者的差距反映整套流程的变化。比较复核方式时，我优先对照同样使用结构化字段的云端策略与混合策略。元数据的独立贡献仍需通过逐项遮蔽验证。
+\sub{一次对辅助生成内容的纠正}
+初稿时序图把开启缓存后的历史读取也画成了访问 \id{ConversationWindow}。对照 \id{adaptive_hybrid.py} 可以看到，缓存开启时通过 \id{cache.load} 恢复状态，另一条分支才读取 \id{window.sessions}。第 2.6 节按实际分支绘制。这个区别也决定了分析延迟时需要检查哪些存储操作。
+\clearpage\phantomsection\pdfbookmark[1]{四　实验结果与分析}{g4}
+\chap{四　实验结果与分析}{4.1}{实验 A：记忆表示对问答的影响}
+\sub{输入与评分}
+12 类配置对话各 10 组。每组一次回答历史生产值、当前生产值、测试值和待实施计划，共 480 个字段。对第 $i$ 组，令 $a_i$ 为四个字段中答对的比例。主指标取 $120$ 个 $a_i$ 的平均值，同时统计四项都正确的组数。以会话为单位配对重采样 5,000 次，保留同一组内四个回答之间的相关性。
+\capx{表 1\quad 固定问答器后，不同上游构建方式的结果}
+\tab{Xrrrr}{记忆输入 & 答对字段 & 准确率 & 全对组数 & 逻辑 Token\\\midrule
+原版默认 & 226 & 47.08\% & 13 & 294,771\\
+原版开启去重 & 226 & 47.08\% & 13 & 294,771\\
+纯模型事实抽取 & 306 & 63.75\% & 10 & 533,674\\
+规则事实抽取 & 342 & 71.25\% & 15 & 438,395\\
+混合抽取，仅提供 L1 & 335 & 69.79\% & 2 & 139,209\\
+\rowcolor{pale}混合抽取，提供 L1 和 L2 & 357 & 74.38\% & 22 & 450,185}
+\sub{总分变化由哪些字段构成}
+\tab{Xrrrr}{方法 & 历史生产 & 当前生产 & 测试环境 & 待实施计划\\\midrule
+原版默认 & 19 & 76 & 50 & 81\\
+混合抽取，两级证据 & 23 & 111 & 104 & 119\\
+\rowcolor{pale}净变化 & $+4$ & $+35$ & $+54$ & $+38$}
+混合抽取相对原版多答对 131 个字段，准确率提高 \key{27.29 个百分点}，配对重采样的 95\% 区间为 20.83 至 33.96 个百分点。增益最大的是测试环境，历史生产值只净增 4 项。只看平均值会高估系统追溯历史的能力。
+
+原版按摘要类型分组，组内至少两条记录才请求去重。对照 120 组日志，开关去重时每组的构建请求都一致，两种配置各调用 360 次，均未额外请求去重。实验 B 因此直接输入同类型摘要对，单独检查合并行为。
+
+\chap{四　实验结果与分析}{4.2}{实验 A：抽取方式与证据层次的消融}
+\sub{模型补充抽取的边际收益}
+固定两级证据，纯规则与混合抽取的差距为 15 个字段，即 3.125 个百分点。把逐组结果按输入类型重新聚合后，差异集中在两类中。
+\tab{Xrrrr}{输入类别 & 字段数 & 规则 & 混合 & 净变化\\\midrule
+口语表达 & 40 & 25 & 36 & $+11$\\
+未实施计划 & 40 & 23 & 27 & $+4$\\
+其余十类合计 & 400 & 294 & 294 & 0}
+规则抽取与混合抽取分别产生 120 和 140 次构建调用，均包含 L2 解释调用。其余十类逐类总分持平，不能理解为每一题的回答都相同。每类只有十个会话，场景分组是事后分析，需要在新模板上复核。
+\sub{固定构建结果，只改变问答器可见的证据}
+\tab{Xrrrr}{字段 & 仅 L1 答对 & 由错变对 & 由对变错 & 加入 L2 后答对\\\midrule
+历史生产值 & 4 & 22 & 3 & 23\\
+当前生产值 & 109 & 8 & 6 & 111\\
+测试环境值 & 111 & 2 & 9 & 104\\
+待实施计划 & 111 & 8 & 0 & 119\\
+\rowcolor{pale}合计 & 335 & 40 & 18 & 357}
+两种输入都承担 77,040 个构建 Token。只提供 L1 时问答使用 62,169 个 Token，加入 L2 后增加到 373,145 个。多消耗 310,976 个问答 Token 换来净增 22 个字段，整组全对从 2 组升到 22 组。这个比较检验的是提供 L2 内容的效果，不能直接估计完全跳过 L2 构建能节省多少费用。
+
+历史字段的净增是相对仅提供 L1 得到的 19 项，与上一页相对原版的 4 项使用不同基线。下一步可按查询日期和环境筛选证据，验证能否在减少输入长度的同时避免测试环境字段退化。
+
+\chap{四　实验结果与分析}{4.3}{实验 B：摘要合并的两种错误}
+120 对同类摘要中，正例与负例各 60 对。最终只返回一条记为合并，返回两条且编号与输入一致记为保留，其余记为无效。负例合并记为 FP，正例保留记为 FN。无效结果单列并计入总分母，正确率按全部 120 对计算。
+\capx{表 2\quad 七种摘要策略在同一批样本上的表现}
+\tab{Xrrrrr}{策略 & FP & FN & 无效 & 调用数 & 正确率\\\midrule
+原版默认 & 0 & 60 & 0 & 0 & 50.00\%\\
+原版开启去重 & 40 & 0 & 1 & 120 & 65.83\%\\
+传统规则 & 10 & 11 & 0 & 0 & 82.50\%\\
+Safe V1 & 0 & 50 & 0 & 0 & 58.33\%\\
+云端模型 & 0 & 11 & 0 & 59 & 90.83\%\\
+\rowcolor{pale}混合策略 & 0 & 10 & 0 & 20 & 91.67\%\\
+自适应混合策略 & 0 & 10 & 0 & 20 & 91.67\%}
+\sub{为什么只看误合并率不够}
+原版默认全部保留，漏掉全部 60 对正例。开启去重后，60 对正例全都合并，但也误合并了 40 对负例。漏合并增加候选数量，误合并则可能使后续聚合丢失独立状态。
+
+第 101 号样本中，签名服务与镜像服务的重连间隔均为 2,400 秒。模型判断应分别保留，却在 \id{unique_items} 中填写了两段正文。原版按编号筛选，两条记录都未匹配，最终返回空列表。该例计为无效输出，也说明了校验接口返回值的必要性。
+\sub{漏合并集中在同一个输入变体}
+混合策略漏掉的 10 对都属于变体 3，即“生产环境”与 \id{prod} 表示同一环境。混合与云端策略对这 10 对的模型调用次数均为零，说明遗漏发生在复核之前。后续可先检查候选生成与本地兼容性判断，再验证别名规范化是否引入新的误合并。
+
+自适应与普通混合在单对输入上表现一致，跨批次差异见实验 C。
+
+
+\chap{四　实验结果与分析}{4.4}{实验 C：复查次数与热层容量}
+\sub{连续访问负载}
+每个配置连续写入 40 批，每批 26 条一级记忆并查询 8 次。三种负载、两档预算、七种方法共 42 个配置，累计读取 13,440 次。统一用 BM25 取前四个候选，证据预算为 512 个序列化字符。每组在六个批次各抽八次问答，共 2,016 条评分记录，问题可能重复。
+\capx{表 3\quad 稳定热点，容量参数 4,096 字符。只有最后三种方法强制限制热层。}
+\tab{Xrrrrr}{方法 & 正文峰值（字符） & 模型复核 & 漏合并 & 可见率 & P95/ms\\\midrule
+最近窗口 & 53,498 & 0 & 120 & 23.21\% & 1.23\\
+原版 L1 与 BM25 & 53,498 & 0 & 120 & 87.86\% & 1.41\\
+混合 & 49,752 & 860 & 40 & 86.07\% & 1.58\\
+\rowcolor{pale}自适应混合 & 47,883 & 122 & 2 & 85.71\% & 1.64\\
+自适应与 LRU & 4,094 & 122 & 2 & 84.64\% & 80.07\\
+\rowcolor{pale}自适应与 LFU & 4,096 & 122 & 2 & 85.36\% & 75.37\\
+自适应与重构 & 4,079 & 163 & 2 & 84.64\% & 75.41}
+\capx{峰值按每批写入后活跃列表的正文字符总数统计。最近窗口保留完整列表，仅对最近 4,096 字符内的完整记录建索引。分层方案则将移出的正文写入冷层，表中仅计热层。}
+\sub{先隔离自适应合并，再加入容量约束}
+关闭分层时，普通混合和自适应混合均答对 41/48 项，均未误合并。自适应方案只做一次全量复查，逻辑复核减少 \key{85.81\%}。压力状态还改变了候选阈值，因此尚不能把漏合并下降全部归因于复查范围。
+
+开启 LFU 后，相对原版 L1 加统一检索，热层峰值减少 \key{92.34\%}，但另有 640 KiB 缓存数据库，读取 P95 从 1.4144 ms 增至 75.3688 ms，约为原来的 53.3 倍。两者抽测都答对 42/48 项，且错误落在相同六项，其中五项涉及冲突判断。完整证据可见率下降 2.50 个百分点，仍不能据此认定检索无损。
+
+\chap{四　实验结果与分析}{4.5}{实验 C：不同访问模式下的策略选择}
+每组 320 次查询中，排除 40 次没有参考记录的查询，余下 280 次组成集合 $Q$。设 $E_q$ 为所需证据标签，$H_q$ 为检索前热层已有的标签。只有整组证据都在热层才算成功。查询级完整证据驻留率为
+\[
+ R=\frac{1}{|Q|}\sum_{q\in Q}\mathbf{1}\{E_q\subseteq H_q\}.
+\]
+可见率在同一集合上检查最终证据是否包含所需字段。
+\capx{表 4\quad 同一负载下，青绿色数值表示最高驻留率或最低延迟}
+\tab{Xlrrrrrr}{\multicolumn{2}{l}{访问条件} & \multicolumn{3}{c}{驻留率（\%）} & \multicolumn{3}{c}{读取 P95（毫秒）}\\
+\rowcolor{light}预算 & 负载 & LRU & LFU & 重构 & LRU & LFU & 重构\\\midrule
+4,096 & 稳定热点 & 59.64 & \key{71.79} & 62.86 & 80.07 & \key{75.37} & 75.41\\
+4,096 & 热点迁移 & \key{62.14} & 58.93 & 57.50 & 79.28 & 81.35 & \key{76.46}\\
+4,096 & 顺序扫描 & 42.14 & \key{52.86} & 40.71 & 74.07 & 74.59 & \key{72.90}\\\midrule
+16,384 & 稳定热点 & 90.71 & \key{91.43} & 87.50 & 103.96 & 97.82 & \key{89.70}\\
+16,384 & 热点迁移 & \key{93.21} & 90.36 & 88.57 & 97.67 & 97.36 & \key{91.00}\\
+16,384 & 顺序扫描 & 72.86 & \key{78.21} & 70.36 & 100.48 & 93.76 & \key{93.00}}
+\sub{热点迁移改变了小容量下的排序}
+稳定热点下，LFU 和 LRU 分别覆盖 201 和 167 次查询，相差 34/280，即 12.14 个百分点。热点迁移后 LRU 领先 3.21 个百分点。顺序扫描时，LFU 比重构多覆盖 34 次，也领先 12.14 个百分点，但三者的最终证据可见率均为 85.36\%。
+\sub{大容量下，驻留率、回答与延迟的最优项不同}
+预算为 16,384 字符时，LRU 在三种负载下分别答对 45、41、41 项，都是三种方法中最高的；Rebuild 的读取 P95 均最低。重构次数由小容量时的 34、34、37 次降至 6、6、7 次。次数变化与容量同时发生，没有独立计时就不能推断延迟变化完全由重构次数引起。
+
+每个配置只抽测 48 项，一项就约占 2.08 个百分点。因此我保留了可选策略，实际部署时应按工作负载和延迟预算重新选择。
+
+\chap{四　实验结果与分析}{4.6}{补充消融：增量索引与动态阈值}
+在稳定热点序列上重放 40 批、每批 26 条一级记忆。每批合并重新设置候选对预算 1,000 和模型复核预算 200，表中次数按 40 批累计。分别切换增量索引与动态阈值。关闭增量时每批全面检查，开启时保留首次进入压力区的全面复查。固定阈值为 0.82，动态模式在压力区降至 0.68。
+\tab{rXrrrr}{触发参数 & 开启的机制 & 兼容检查 & 模型复核 & 误合并 & 漏合并\\\midrule
+4,096 & 均关闭 & 2,540 & 860 & 0 & 40\\
+ & 仅增量 & 206 & 82 & 0 & 40\\
+ & 仅动态 & 1,763 & 900 & 0 & 2\\
+\rowcolor{pale} & 两者同时 & 206 & 122 & 0 & 2\\
+16,384 & 均关闭 & 2,540 & 860 & 0 & 40\\
+ & 仅增量 & 230 & 90 & 0 & 40\\
+ & 仅动态 & 1,815 & 900 & 0 & 10\\
+\rowcolor{pale} & 两者同时 & 230 & 130 & 0 & 10}
+\capx{每批写入时检查 5 对关系，合计 120 对应合并、80 对应分开。漏合并按当批结果计数，后续复查不回改历史得分。触发参数以字符计，不限制热层容量。}
+\sub{增量索引减少了多少重复判断}
+在 4,096 字符下，固定阈值时复核从 860 次降至 82 次，减少 \key{90.47\%}。动态阈值下也节省了 778 次。两组比较中漏合并数分别保持在 40 对和 2 对，说明此次减少复核主要来自跳过重复候选。
+\sub{动态阈值增加的复核是否值得}
+保持增量索引开启，动态阈值多用 40 次复核，在两个触发参数下分别少漏 38 对和 30 对。较晚触发会推迟部分纠错。该结果来自同一序列的离线重放，复用了已保存的模型响应，复核次数表示逻辑请求量，不代表新增 API 调用或实测耗时。
+\chap{四　实验结果与分析}{4.7}{读取延迟的来源与测量范围}
+\newcommand{\barx}[2]{\textcolor{#1}{\rule{#2mm}{7pt}}}
+\sub{稳定热点下的复核次数与读取延迟}
+\noindent\begin{tabular}{@{}ll@{}}
+固定阈值、全面检查 & \barx{navy}{86} 860 次\\
+仅增量 & \barx{jade}{8.2} 82 次\\
+仅动态 & \barx{navy}{90} 900 次\\
+两者同时 & \barx{jade}{12.2} 122 次
+\end{tabular}
+\capx{图一　触发参数为 4,096 字符时的逻辑复核次数。复核发生在写入阶段。}
+\medskip
+\noindent\begin{tabular}{@{}ll@{}}
+原版 L1 与 BM25 & \barx{navy}{1.692} 1.41 ms\\
+自适应与 LFU & \barx{jade}{90.444} 75.37 ms
+\end{tabular}
+\capx{图二　实验 C 的读取 P95。LFU 热层上限为 4,096 字符。两图使用各自的横轴单位。}
+\sub{一次查询经过哪些步骤}
+每批先用热层正文、冷层摘要和目录标识构建 BM25 索引。计时从检索阶段开始，涵盖排序、摘要查询、按需获取正文及证据预算控制，排除前面的建索引和后面的模型问答。因此图二只反映读取路径的一部分。
+\sub{为什么命中热层也可能产生写入}
+\id{lookup} 加载状态并解析别名。只请求摘要时可以提前返回。请求完整内容时，即使命中热层，也要更新访问统计，保存快照时还涉及序列化、SQLite 写事务和版本校验。冷层命中则还需要取回正文。
+\sub{如何进一步定位开销}
+目前无法从两个 P95 的差值推算一次冷读取的耗时。下一轮应分别记录状态加载、正文获取和快照提交的耗时，按冷热命中拆分统计，再对比逐次提交与批量提交，并检查异常退出后可能丢失的访问计数。
+\chap{四　实验结果与分析}{4.8}{在不同约束下如何选择方案}
+\sub{我会优先启用哪些改进}
+如果支付服务持续写入配置记录，我会先确定需要回答的问题，再决定保存形式。对于重复写入的摘要，我会先启用自适应合并，观察热层规模是否真的成为限制。
+\tab{p{33mm}p{49mm}X}{主要需求 & 选择及依据 & 使用时要注意什么\\\midrule
+追踪配置变化 & 混合抽取配合两级证据，答对 357/480 个字段 & 相对规则抽取只多答对 15 项。表达固定时应同时考虑调用成本。\\
+减少跨环境误合并 & 混合策略在 60 对负例中未误合并 & 仍漏掉 10 对同义表达。实际输入若缺少环境信息，需重新验证。\\
+减少重复复核 & 固定阈值时，增量索引使复核从 860 次降至 82 次 & 漏合并仍有 40 对。此处只改变检查范围。\\
+减少遗漏 & 启用增量索引后再调整阈值，漏合并从 40 对降至 2 对 & 多出 40 次逻辑复核。该结论来自稳定热点的同一段重放。\\
+限制常驻正文 & 在 4,096 字符预算下，LFU 将热层峰值控制在上限内 & 增加数据库访问。需要结合读取延迟和完整证据可见率决定是否开启。}
+\sub{哪些收益不能相加}
+相对原版 L1 配合 BM25 的 53,498 个字符，LFU 组合的热层峰值下降 92.34\%。冷层仍然保存正文，缓存数据库还占用约 640 KiB。字符数与数据库字节数的单位不同，不能据此计算整机内存或磁盘节省比例。
+
+第 4.1 节测量配置问答，第 4.3 节测量成对合并，第 4.4 节重放连续访问。把各表中最好的数字放在一起，无法推导同一条线上请求能同时取得这些收益。
+\clearpage\phantomsection\pdfbookmark[1]{五　结论与复现}{g5}
+\chap{五　结论与复现}{5.1}{结论与展望}
+\sub{哪些设计值得保留}
+这次扩展中，我认为最重要的设计是把三个决定分开。事实能否合并取决于语义与来源，某一版本能否被选中取决于查询上下文，正文是否常驻则取决于访问统计和容量。三者如果放在同一个删除规则中，就很难保证低频历史信息仍可追溯。当前实现允许独立调整合并条件和容量管理，并保留原版默认摘要入口。
+
+从实验结果看，优先采用哪项改进取决于实际约束。混合抽取比纯规则多答对的 15 个字段集中在两类表达中，格式稳定时可以先采用规则。对持续写入的摘要，关闭分层时，自适应合并已能把复核次数从 860 次降到 122 次。只有需要严格限制常驻正文时，才需要承担冷热分层带来的读写开销。
+\sub{结论的适用范围}
+样本由有限模板生成，输入和问题可能重复。重采样区间只反映这批会话的波动。实验 A 没有经过完整的线上检索路由，实验 C 跳过 L0 抽取，且使用固定检索器。单一模型、单次负载运行和局部计时无法说明多用户并发与线上尾延迟。热层预算也不能代替进程内存和磁盘占用。
+\sub{展望}
+历史查询是我最想继续研究的方向。当前系统已经能保留不同版本，但在 120 个历史值问题中只答对了 23 个。我希望让版本管理器直接参与问答，先按日期和环境选出有效记录，再由模型组织回答。通过对比筛选前后的准确率和输入长度，可以判断更少、更相关的证据能否帮助模型选对版本。
+
+摘要合并方面，十对漏合并都涉及环境别名。可以在项目范围内维护别名映射，同时保留原始写法，以便检查规范化是否引入新的误合并。
+
+长期来看，还需要用真实项目的连续记录联合验证整个流程。我计划分别测量状态加载、正文回填和事务提交的耗时，比较逐次写回与批量写回，并在重启后检查访问统计是否一致。这样才能判断降低读取延迟需要付出多少存储和恢复成本。
+
+\chap{五　结论与复现}{5.2}{离线复核与专项测试}
+\sub{先复核表格，再检查实现}
+以下命令均从提交仓库根目录运行。第一步使用 Python 标准库核对已有结果，无需安装 Mandol、下载模型或设置密钥。解压仓库后请保持各目录的相对位置。
+\begin{code}
+python reproduce.py verify
+\end{code}
+\id{verification/records.json} 保存逐组得分。复核程序按字段汇总实验 A 的命中数，按标签统计实验 B 的两类错误，并核对实验 C 的配置数、读取次数和抽测结果。它还检查第 1.4 节与第 4.6 节的统计表，不能代替重新运行模型。
+\sub{建立测试环境}
+提交前使用 Windows、64 位 Python 3.12.14 和 Git 验证。根目录的依赖清单记录了该环境中的包版本。以下为 PowerShell 示例，首次安装依赖需要访问软件源。
+\begin{code}
+py -3.12 -m venv .venv
+$py = ".\.venv\Scripts\python.exe"
+& $py -m pip install -r requirements.txt
+& $py reproduce.py test
+\end{code}
+入口先加载 FAISS，再依次收集第 3.2 节中的四个专项测试文件。预期共 53 项通过。原始日志保存在 \id{verification/test.log}，不同机器的耗时会有变化。
+\sub{如何理解代码统计快照}
+\id{scope.csv} 记录了开发仓库整理前的工作区状态。原版文件按 Git 增删行计数，新增文件按当时尚未跟踪的文件计数。提交仓库已重新组织目录，新增文件纳入版本管理后，原统计脚本的条件也会变化。复核时请以这份快照为准。第 1.4 节的五个脚本仅用于工作量统计，另附两个运行依赖脚本。
+\chap{五　结论与复现}{5.3}{重放实验与原版基线}
+\sub{为什么提供独立的运行入口}
+原实验会在 Mandol 目录中读取原版提交并导出源码。课程仓库还包含同级的实验目录。为了保持原脚本所需的路径，入口临时建立独立的 Git 对象读取环境，从 \id{baseline/pack} 读取原版快照。整个过程不需要切换当前分支。
+\begin{code}
+& $py reproduce.py short
+& $py reproduce.py long
+& $py reproduce.py ablate
+\end{code}
+前两条用固定响应检查 12 组短实验和 7 个长实验配置。第三条从实验 C 的归档读取稳定热点序列与响应，在临时目录重放八组消融，再逐行比对 \id{ablation.csv}。全程不请求远程模型。
+\sub{对照正式运行记录}
+\tab{p{37mm}X}{归档文件 & 包内路径（相对 \id{mandol-coursework/results}）\\\midrule
+\id{run-AB.zip} & \id{final_eval/f5a5dd1906fd2cb7}\\
+\id{run-C.zip} & \id{final_long/api/7478c04f4f51106d}}
+两个归档均在 \id{verification} 下。若只复核或重放，无需手动解压。正式实验使用 Qwen3.8-Flash，随机种子为 20270117。模型服务更新后，同一输入也可能产生不同输出。
+\sub{重新请求模型会产生费用}
+如需独立复跑，请使用干净的工作副本，在当前会话安全设置 \id{DASHSCOPE_API_KEY}，确认服务地址和额度后再执行下列命令。已有运行目录中的相同请求可能使用缓存，不能当作独立重复。
+\begin{code}
+& $py reproduce.py short --api
+& $py reproduce.py long --api
+\end{code}
+\end{document}

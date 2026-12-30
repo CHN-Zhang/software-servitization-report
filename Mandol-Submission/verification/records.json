@@ -1,0 +1,8882 @@
+[
+ {
+  "id": 1,
+  "kind": "等值换算",
+  "equivalent": true,
+  "variant": 0,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    true
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 2,
+  "kind": "跨服务",
+  "equivalent": true,
+  "variant": 1,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 3,
+  "kind": "同日冲突",
+  "equivalent": true,
+  "variant": 2,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 4,
+  "kind": "未实施",
+  "equivalent": true,
+  "variant": 3,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 5,
+  "kind": "缺失测试",
+  "equivalent": true,
+  "variant": 4,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 6,
+  "kind": "缺失计划",
+  "equivalent": true,
+  "variant": 5,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 7,
+  "kind": "逆序",
+  "equivalent": false,
+  "variant": 6,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 8,
+  "kind": "多次变更",
+  "equivalent": false,
+  "variant": 7,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 9,
+  "kind": "口语",
+  "equivalent": false,
+  "variant": 8,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 10,
+  "kind": "近义重复",
+  "equivalent": false,
+  "variant": 9,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 11,
+  "kind": "干扰数字",
+  "equivalent": false,
+  "variant": 10,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 12,
+  "kind": "否决",
+  "equivalent": false,
+  "variant": 11,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 13,
+  "kind": "等值换算",
+  "equivalent": true,
+  "variant": 5,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 14,
+  "kind": "跨服务",
+  "equivalent": false,
+  "variant": 6,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 15,
+  "kind": "同日冲突",
+  "equivalent": false,
+  "variant": 7,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 16,
+  "kind": "未实施",
+  "equivalent": false,
+  "variant": 8,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 17,
+  "kind": "缺失测试",
+  "equivalent": false,
+  "variant": 9,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 18,
+  "kind": "缺失计划",
+  "equivalent": false,
+  "variant": 10,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 19,
+  "kind": "逆序",
+  "equivalent": false,
+  "variant": 11,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 20,
+  "kind": "多次变更",
+  "equivalent": true,
+  "variant": 0,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "model": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    true
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 21,
+  "kind": "口语",
+  "equivalent": true,
+  "variant": 1,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 22,
+  "kind": "近义重复",
+  "equivalent": true,
+  "variant": 2,
+  "A": {
+   "native": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 23,
+  "kind": "干扰数字",
+  "equivalent": true,
+  "variant": 3,
+  "A": {
+   "native": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "rules": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 24,
+  "kind": "否决",
+  "equivalent": true,
+  "variant": 4,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 25,
+  "kind": "等值换算",
+  "equivalent": false,
+  "variant": 10,
+  "A": {
+   "native": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 26,
+  "kind": "跨服务",
+  "equivalent": false,
+  "variant": 11,
+  "A": {
+   "native": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 27,
+  "kind": "同日冲突",
+  "equivalent": true,
+  "variant": 0,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    true
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 28,
+  "kind": "未实施",
+  "equivalent": true,
+  "variant": 1,
+  "A": {
+   "native": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 29,
+  "kind": "缺失测试",
+  "equivalent": true,
+  "variant": 2,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    false,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 30,
+  "kind": "缺失计划",
+  "equivalent": true,
+  "variant": 3,
+  "A": {
+   "native": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 31,
+  "kind": "逆序",
+  "equivalent": true,
+  "variant": 4,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 32,
+  "kind": "多次变更",
+  "equivalent": true,
+  "variant": 5,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 33,
+  "kind": "口语",
+  "equivalent": false,
+  "variant": 6,
+  "A": {
+   "native": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "model": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 34,
+  "kind": "近义重复",
+  "equivalent": false,
+  "variant": 7,
+  "A": {
+   "native": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 35,
+  "kind": "干扰数字",
+  "equivalent": false,
+  "variant": 8,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 36,
+  "kind": "否决",
+  "equivalent": false,
+  "variant": 9,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 37,
+  "kind": "等值换算",
+  "equivalent": true,
+  "variant": 3,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 38,
+  "kind": "跨服务",
+  "equivalent": true,
+  "variant": 4,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 39,
+  "kind": "同日冲突",
+  "equivalent": true,
+  "variant": 5,
+  "A": {
+   "native": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 40,
+  "kind": "未实施",
+  "equivalent": false,
+  "variant": 6,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 41,
+  "kind": "缺失测试",
+  "equivalent": false,
+  "variant": 7,
+  "A": {
+   "native": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 42,
+  "kind": "缺失计划",
+  "equivalent": false,
+  "variant": 8,
+  "A": {
+   "native": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 43,
+  "kind": "逆序",
+  "equivalent": false,
+  "variant": 9,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "rules": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 44,
+  "kind": "多次变更",
+  "equivalent": false,
+  "variant": 10,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "rules": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 45,
+  "kind": "口语",
+  "equivalent": false,
+  "variant": 11,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "model": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 46,
+  "kind": "近义重复",
+  "equivalent": true,
+  "variant": 0,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    true
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 47,
+  "kind": "干扰数字",
+  "equivalent": true,
+  "variant": 1,
+  "A": {
+   "native": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 48,
+  "kind": "否决",
+  "equivalent": true,
+  "variant": 2,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 49,
+  "kind": "等值换算",
+  "equivalent": false,
+  "variant": 8,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 50,
+  "kind": "跨服务",
+  "equivalent": false,
+  "variant": 9,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 51,
+  "kind": "同日冲突",
+  "equivalent": false,
+  "variant": 10,
+  "A": {
+   "native": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 52,
+  "kind": "未实施",
+  "equivalent": false,
+  "variant": 11,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 53,
+  "kind": "缺失测试",
+  "equivalent": true,
+  "variant": 0,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    true
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 54,
+  "kind": "缺失计划",
+  "equivalent": true,
+  "variant": 1,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 55,
+  "kind": "逆序",
+  "equivalent": true,
+  "variant": 2,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 56,
+  "kind": "多次变更",
+  "equivalent": true,
+  "variant": 3,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 57,
+  "kind": "口语",
+  "equivalent": true,
+  "variant": 4,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 58,
+  "kind": "近义重复",
+  "equivalent": true,
+  "variant": 5,
+  "A": {
+   "native": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 59,
+  "kind": "干扰数字",
+  "equivalent": false,
+  "variant": 6,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 60,
+  "kind": "否决",
+  "equivalent": false,
+  "variant": 7,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 61,
+  "kind": "等值换算",
+  "equivalent": true,
+  "variant": 1,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 62,
+  "kind": "跨服务",
+  "equivalent": true,
+  "variant": 2,
+  "A": {
+   "native": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 63,
+  "kind": "同日冲突",
+  "equivalent": true,
+  "variant": 3,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 64,
+  "kind": "未实施",
+  "equivalent": true,
+  "variant": 4,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 65,
+  "kind": "缺失测试",
+  "equivalent": true,
+  "variant": 5,
+  "A": {
+   "native": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "model": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 66,
+  "kind": "缺失计划",
+  "equivalent": false,
+  "variant": 6,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 67,
+  "kind": "逆序",
+  "equivalent": false,
+  "variant": 7,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 68,
+  "kind": "多次变更",
+  "equivalent": false,
+  "variant": 8,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 69,
+  "kind": "口语",
+  "equivalent": false,
+  "variant": 9,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 70,
+  "kind": "近义重复",
+  "equivalent": false,
+  "variant": 10,
+  "A": {
+   "native": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 71,
+  "kind": "干扰数字",
+  "equivalent": false,
+  "variant": 11,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 72,
+  "kind": "否决",
+  "equivalent": true,
+  "variant": 0,
+  "A": {
+   "native": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    true
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 73,
+  "kind": "等值换算",
+  "equivalent": false,
+  "variant": 6,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 74,
+  "kind": "跨服务",
+  "equivalent": false,
+  "variant": 7,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 75,
+  "kind": "同日冲突",
+  "equivalent": false,
+  "variant": 8,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 76,
+  "kind": "未实施",
+  "equivalent": false,
+  "variant": 9,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 77,
+  "kind": "缺失测试",
+  "equivalent": false,
+  "variant": 10,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "hybrid": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    false,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 78,
+  "kind": "缺失计划",
+  "equivalent": false,
+  "variant": 11,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 79,
+  "kind": "逆序",
+  "equivalent": true,
+  "variant": 0,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    true
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 80,
+  "kind": "多次变更",
+  "equivalent": true,
+  "variant": 1,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 81,
+  "kind": "口语",
+  "equivalent": true,
+  "variant": 2,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 82,
+  "kind": "近义重复",
+  "equivalent": true,
+  "variant": 3,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 83,
+  "kind": "干扰数字",
+  "equivalent": true,
+  "variant": 4,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 84,
+  "kind": "否决",
+  "equivalent": true,
+  "variant": 5,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 85,
+  "kind": "等值换算",
+  "equivalent": false,
+  "variant": 11,
+  "A": {
+   "native": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 86,
+  "kind": "跨服务",
+  "equivalent": true,
+  "variant": 0,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    true
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 87,
+  "kind": "同日冲突",
+  "equivalent": true,
+  "variant": 1,
+  "A": {
+   "native": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "native_on": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 88,
+  "kind": "未实施",
+  "equivalent": true,
+  "variant": 2,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 89,
+  "kind": "缺失测试",
+  "equivalent": true,
+  "variant": 3,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    false,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 90,
+  "kind": "缺失计划",
+  "equivalent": true,
+  "variant": 4,
+  "A": {
+   "native": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 91,
+  "kind": "逆序",
+  "equivalent": true,
+  "variant": 5,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 92,
+  "kind": "多次变更",
+  "equivalent": false,
+  "variant": 6,
+  "A": {
+   "native": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 93,
+  "kind": "口语",
+  "equivalent": false,
+  "variant": 7,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 94,
+  "kind": "近义重复",
+  "equivalent": false,
+  "variant": 8,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 95,
+  "kind": "干扰数字",
+  "equivalent": false,
+  "variant": 9,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 96,
+  "kind": "否决",
+  "equivalent": false,
+  "variant": 10,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 97,
+  "kind": "等值换算",
+  "equivalent": true,
+  "variant": 4,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 98,
+  "kind": "跨服务",
+  "equivalent": true,
+  "variant": 5,
+  "A": {
+   "native": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "rules": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 99,
+  "kind": "同日冲突",
+  "equivalent": false,
+  "variant": 6,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "model": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "hybrid": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 100,
+  "kind": "未实施",
+  "equivalent": false,
+  "variant": 7,
+  "A": {
+   "native": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "model": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 101,
+  "kind": "缺失测试",
+  "equivalent": false,
+  "variant": 8,
+  "A": {
+   "native": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    false,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    false,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 102,
+  "kind": "缺失计划",
+  "equivalent": false,
+  "variant": 9,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 103,
+  "kind": "逆序",
+  "equivalent": false,
+  "variant": 10,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 104,
+  "kind": "多次变更",
+  "equivalent": false,
+  "variant": 11,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 105,
+  "kind": "口语",
+  "equivalent": true,
+  "variant": 0,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    true
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 106,
+  "kind": "近义重复",
+  "equivalent": true,
+  "variant": 1,
+  "A": {
+   "native": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 107,
+  "kind": "干扰数字",
+  "equivalent": true,
+  "variant": 2,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 108,
+  "kind": "否决",
+  "equivalent": true,
+  "variant": 3,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 109,
+  "kind": "等值换算",
+  "equivalent": false,
+  "variant": 9,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 110,
+  "kind": "跨服务",
+  "equivalent": false,
+  "variant": 10,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 111,
+  "kind": "同日冲突",
+  "equivalent": false,
+  "variant": 11,
+  "A": {
+   "native": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "native_on": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 112,
+  "kind": "未实施",
+  "equivalent": true,
+  "variant": 0,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "model": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    true
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 113,
+  "kind": "缺失测试",
+  "equivalent": true,
+  "variant": 1,
+  "A": {
+   "native": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    false,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 114,
+  "kind": "缺失计划",
+  "equivalent": true,
+  "variant": 2,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 115,
+  "kind": "逆序",
+  "equivalent": true,
+  "variant": 3,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 116,
+  "kind": "多次变更",
+  "equivalent": true,
+  "variant": 4,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 117,
+  "kind": "口语",
+  "equivalent": true,
+  "variant": 5,
+  "A": {
+   "native": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "native_on": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rules": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    true
+   ],
+   "cloud_llm": [
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true
+   ],
+   "adaptive_hybrid": [
+    true,
+    true
+   ]
+  }
+ },
+ {
+  "id": 118,
+  "kind": "近义重复",
+  "equivalent": false,
+  "variant": 6,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    true
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 119,
+  "kind": "干扰数字",
+  "equivalent": false,
+  "variant": 7,
+  "A": {
+   "native": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "native_on": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "rules": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "id": 120,
+  "kind": "否决",
+  "equivalent": false,
+  "variant": 8,
+  "A": {
+   "native": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "native_on": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rules": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "model": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "hybrid": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "hybrid_l1": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  "B": {
+   "native": [
+    true,
+    false
+   ],
+   "native_on": [
+    true,
+    false
+   ],
+   "safe_v1": [
+    true,
+    false
+   ],
+   "traditional": [
+    true,
+    false
+   ],
+   "cloud_llm": [
+    true,
+    false
+   ],
+   "hybrid": [
+    true,
+    false
+   ],
+   "adaptive_hybrid": [
+    true,
+    false
+   ]
+  }
+ }
+]

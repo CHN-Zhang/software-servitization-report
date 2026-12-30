@@ -1,0 +1,2017 @@
+profile,limit,mode,block,task,question,strict
+stable,4096,recent,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+stable,4096,recent,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,recent,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,recent,0,cause,工单 R00006 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,recent,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+stable,4096,recent,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+stable,4096,recent,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+stable,4096,recent,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,4096,recent,9,change,工单 R00006 生产超时变更后减去初始值是多少秒？,False
+stable,4096,recent,9,compare,工单 R00006 和 R00003 变更后生产超时相差多少秒？取绝对值。,False
+stable,4096,recent,9,plan,工单 R00010 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+stable,4096,recent,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,recent,9,conflict,工单 R00017 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,recent,9,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,4096,recent,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,False
+stable,4096,recent,9,direct,工单 R00003 变更后已生效的生产超时是多少秒？,False
+stable,4096,recent,16,change,工单 R00006 生产超时变更后减去初始值是多少秒？,False
+stable,4096,recent,16,compare,工单 R00006 和 R00000 变更后生产超时相差多少秒？取绝对值。,False
+stable,4096,recent,16,plan,工单 R00045 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+stable,4096,recent,16,cause,工单 R00168 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,recent,16,conflict,工单 R00042 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,recent,16,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,4096,recent,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,False
+stable,4096,recent,16,direct,工单 R00000 变更后已生效的生产超时是多少秒？,False
+stable,4096,recent,25,change,工单 R00003 生产超时变更后减去初始值是多少秒？,False
+stable,4096,recent,25,compare,工单 R00003 和 R00000 变更后生产超时相差多少秒？取绝对值。,False
+stable,4096,recent,25,plan,工单 R00050 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+stable,4096,recent,25,cause,工单 R00257 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,recent,25,conflict,工单 R00057 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,recent,25,missing,工单 R00003 的回滚审批人姓名是什么？,True
+stable,4096,recent,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,False
+stable,4096,recent,25,direct,工单 R00000 变更后已生效的生产超时是多少秒？,False
+stable,4096,recent,32,change,工单 R00004 生产超时变更后减去初始值是多少秒？,False
+stable,4096,recent,32,compare,工单 R00004 和 R00001 变更后生产超时相差多少秒？取绝对值。,False
+stable,4096,recent,32,plan,工单 R00030 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+stable,4096,recent,32,cause,工单 R00323 生产超时变更的原因是什么？用原文四个汉字。,False
+stable,4096,recent,32,conflict,工单 R00032 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,recent,32,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,4096,recent,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,False
+stable,4096,recent,32,direct,工单 R00001 变更后已生效的生产超时是多少秒？,False
+stable,4096,recent,39,change,工单 R00004 生产超时变更后减去初始值是多少秒？,False
+stable,4096,recent,39,compare,工单 R00004 和 R00006 变更后生产超时相差多少秒？取绝对值。,False
+stable,4096,recent,39,plan,工单 R00158 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+stable,4096,recent,39,cause,工单 R00391 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,recent,39,conflict,工单 R00157 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,recent,39,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,4096,recent,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,False
+stable,4096,recent,39,direct,工单 R00006 变更后已生效的生产超时是多少秒？,False
+stable,4096,original_bm25,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+stable,4096,original_bm25,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,original_bm25,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,original_bm25,0,cause,工单 R00006 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,original_bm25,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+stable,4096,original_bm25,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+stable,4096,original_bm25,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+stable,4096,original_bm25,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,4096,original_bm25,9,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,4096,original_bm25,9,compare,工单 R00006 和 R00003 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,original_bm25,9,plan,工单 R00010 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,original_bm25,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,original_bm25,9,conflict,工单 R00017 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,original_bm25,9,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,4096,original_bm25,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,4096,original_bm25,9,direct,工单 R00003 变更后已生效的生产超时是多少秒？,True
+stable,4096,original_bm25,16,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,4096,original_bm25,16,compare,工单 R00006 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,original_bm25,16,plan,工单 R00045 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,original_bm25,16,cause,工单 R00168 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,original_bm25,16,conflict,工单 R00042 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,original_bm25,16,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,4096,original_bm25,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+stable,4096,original_bm25,16,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,4096,original_bm25,25,change,工单 R00003 生产超时变更后减去初始值是多少秒？,False
+stable,4096,original_bm25,25,compare,工单 R00003 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,original_bm25,25,plan,工单 R00050 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,original_bm25,25,cause,工单 R00257 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,original_bm25,25,conflict,工单 R00057 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,original_bm25,25,missing,工单 R00003 的回滚审批人姓名是什么？,True
+stable,4096,original_bm25,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+stable,4096,original_bm25,25,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,4096,original_bm25,32,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,4096,original_bm25,32,compare,工单 R00004 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,original_bm25,32,plan,工单 R00030 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,original_bm25,32,cause,工单 R00323 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,original_bm25,32,conflict,工单 R00032 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,original_bm25,32,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,4096,original_bm25,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+stable,4096,original_bm25,32,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,4096,original_bm25,39,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,4096,original_bm25,39,compare,工单 R00004 和 R00006 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,original_bm25,39,plan,工单 R00158 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,original_bm25,39,cause,工单 R00391 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,original_bm25,39,conflict,工单 R00157 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,original_bm25,39,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,4096,original_bm25,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,4096,original_bm25,39,direct,工单 R00006 变更后已生效的生产超时是多少秒？,True
+stable,4096,hybrid,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+stable,4096,hybrid,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,hybrid,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,hybrid,0,cause,工单 R00006 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,hybrid,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+stable,4096,hybrid,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+stable,4096,hybrid,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+stable,4096,hybrid,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,4096,hybrid,9,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,4096,hybrid,9,compare,工单 R00006 和 R00003 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,hybrid,9,plan,工单 R00010 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,hybrid,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,hybrid,9,conflict,工单 R00017 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,hybrid,9,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,4096,hybrid,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,4096,hybrid,9,direct,工单 R00003 变更后已生效的生产超时是多少秒？,True
+stable,4096,hybrid,16,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,4096,hybrid,16,compare,工单 R00006 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,hybrid,16,plan,工单 R00045 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,hybrid,16,cause,工单 R00168 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,hybrid,16,conflict,工单 R00042 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,hybrid,16,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,4096,hybrid,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+stable,4096,hybrid,16,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,4096,hybrid,25,change,工单 R00003 生产超时变更后减去初始值是多少秒？,False
+stable,4096,hybrid,25,compare,工单 R00003 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,hybrid,25,plan,工单 R00050 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,hybrid,25,cause,工单 R00257 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,hybrid,25,conflict,工单 R00057 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,hybrid,25,missing,工单 R00003 的回滚审批人姓名是什么？,True
+stable,4096,hybrid,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+stable,4096,hybrid,25,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,4096,hybrid,32,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,4096,hybrid,32,compare,工单 R00004 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,hybrid,32,plan,工单 R00030 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,hybrid,32,cause,工单 R00323 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,hybrid,32,conflict,工单 R00032 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,hybrid,32,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,4096,hybrid,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+stable,4096,hybrid,32,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,4096,hybrid,39,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,4096,hybrid,39,compare,工单 R00004 和 R00006 变更后生产超时相差多少秒？取绝对值。,False
+stable,4096,hybrid,39,plan,工单 R00158 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,hybrid,39,cause,工单 R00391 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,hybrid,39,conflict,工单 R00157 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,hybrid,39,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,4096,hybrid,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,4096,hybrid,39,direct,工单 R00006 变更后已生效的生产超时是多少秒？,True
+stable,4096,adaptive,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+stable,4096,adaptive,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,adaptive,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,adaptive,0,cause,工单 R00006 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,adaptive,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+stable,4096,adaptive,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+stable,4096,adaptive,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+stable,4096,adaptive,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,4096,adaptive,9,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,4096,adaptive,9,compare,工单 R00006 和 R00003 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,adaptive,9,plan,工单 R00010 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,adaptive,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,adaptive,9,conflict,工单 R00017 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,adaptive,9,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,4096,adaptive,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,4096,adaptive,9,direct,工单 R00003 变更后已生效的生产超时是多少秒？,True
+stable,4096,adaptive,16,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,4096,adaptive,16,compare,工单 R00006 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,adaptive,16,plan,工单 R00045 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,adaptive,16,cause,工单 R00168 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,adaptive,16,conflict,工单 R00042 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,adaptive,16,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,4096,adaptive,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+stable,4096,adaptive,16,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,4096,adaptive,25,change,工单 R00003 生产超时变更后减去初始值是多少秒？,False
+stable,4096,adaptive,25,compare,工单 R00003 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,adaptive,25,plan,工单 R00050 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,adaptive,25,cause,工单 R00257 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,adaptive,25,conflict,工单 R00057 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,adaptive,25,missing,工单 R00003 的回滚审批人姓名是什么？,True
+stable,4096,adaptive,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+stable,4096,adaptive,25,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,4096,adaptive,32,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,4096,adaptive,32,compare,工单 R00004 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,adaptive,32,plan,工单 R00030 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,adaptive,32,cause,工单 R00323 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,adaptive,32,conflict,工单 R00032 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,adaptive,32,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,4096,adaptive,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+stable,4096,adaptive,32,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,4096,adaptive,39,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,4096,adaptive,39,compare,工单 R00004 和 R00006 变更后生产超时相差多少秒？取绝对值。,False
+stable,4096,adaptive,39,plan,工单 R00158 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,adaptive,39,cause,工单 R00391 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,adaptive,39,conflict,工单 R00157 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,adaptive,39,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,4096,adaptive,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,4096,adaptive,39,direct,工单 R00006 变更后已生效的生产超时是多少秒？,True
+stable,4096,lru,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+stable,4096,lru,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,lru,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,lru,0,cause,工单 R00006 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,lru,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+stable,4096,lru,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+stable,4096,lru,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+stable,4096,lru,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,4096,lru,9,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,4096,lru,9,compare,工单 R00006 和 R00003 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,lru,9,plan,工单 R00010 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,lru,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,lru,9,conflict,工单 R00017 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,lru,9,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,4096,lru,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,4096,lru,9,direct,工单 R00003 变更后已生效的生产超时是多少秒？,True
+stable,4096,lru,16,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,4096,lru,16,compare,工单 R00006 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,lru,16,plan,工单 R00045 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,lru,16,cause,工单 R00168 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,lru,16,conflict,工单 R00042 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,lru,16,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,4096,lru,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+stable,4096,lru,16,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,4096,lru,25,change,工单 R00003 生产超时变更后减去初始值是多少秒？,False
+stable,4096,lru,25,compare,工单 R00003 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,lru,25,plan,工单 R00050 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,lru,25,cause,工单 R00257 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,lru,25,conflict,工单 R00057 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,lru,25,missing,工单 R00003 的回滚审批人姓名是什么？,True
+stable,4096,lru,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+stable,4096,lru,25,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,4096,lru,32,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,4096,lru,32,compare,工单 R00004 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,lru,32,plan,工单 R00030 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,lru,32,cause,工单 R00323 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,lru,32,conflict,工单 R00032 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,lru,32,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,4096,lru,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+stable,4096,lru,32,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,4096,lru,39,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,4096,lru,39,compare,工单 R00004 和 R00006 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,lru,39,plan,工单 R00158 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,lru,39,cause,工单 R00391 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,lru,39,conflict,工单 R00157 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,lru,39,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,4096,lru,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,4096,lru,39,direct,工单 R00006 变更后已生效的生产超时是多少秒？,True
+stable,4096,lfu,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+stable,4096,lfu,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,lfu,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,lfu,0,cause,工单 R00006 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,lfu,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+stable,4096,lfu,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+stable,4096,lfu,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+stable,4096,lfu,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,4096,lfu,9,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,4096,lfu,9,compare,工单 R00006 和 R00003 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,lfu,9,plan,工单 R00010 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,lfu,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,lfu,9,conflict,工单 R00017 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,lfu,9,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,4096,lfu,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,4096,lfu,9,direct,工单 R00003 变更后已生效的生产超时是多少秒？,True
+stable,4096,lfu,16,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,4096,lfu,16,compare,工单 R00006 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,lfu,16,plan,工单 R00045 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,lfu,16,cause,工单 R00168 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,lfu,16,conflict,工单 R00042 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,lfu,16,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,4096,lfu,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+stable,4096,lfu,16,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,4096,lfu,25,change,工单 R00003 生产超时变更后减去初始值是多少秒？,False
+stable,4096,lfu,25,compare,工单 R00003 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,lfu,25,plan,工单 R00050 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,lfu,25,cause,工单 R00257 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,lfu,25,conflict,工单 R00057 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,lfu,25,missing,工单 R00003 的回滚审批人姓名是什么？,True
+stable,4096,lfu,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+stable,4096,lfu,25,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,4096,lfu,32,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,4096,lfu,32,compare,工单 R00004 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,lfu,32,plan,工单 R00030 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,lfu,32,cause,工单 R00323 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,lfu,32,conflict,工单 R00032 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,lfu,32,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,4096,lfu,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+stable,4096,lfu,32,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,4096,lfu,39,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,4096,lfu,39,compare,工单 R00004 和 R00006 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,lfu,39,plan,工单 R00158 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,lfu,39,cause,工单 R00391 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,lfu,39,conflict,工单 R00157 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,lfu,39,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,4096,lfu,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,4096,lfu,39,direct,工单 R00006 变更后已生效的生产超时是多少秒？,True
+stable,4096,rebuild,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+stable,4096,rebuild,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,rebuild,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,rebuild,0,cause,工单 R00006 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,rebuild,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+stable,4096,rebuild,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+stable,4096,rebuild,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+stable,4096,rebuild,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,4096,rebuild,9,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,4096,rebuild,9,compare,工单 R00006 和 R00003 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,rebuild,9,plan,工单 R00010 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,rebuild,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,rebuild,9,conflict,工单 R00017 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,rebuild,9,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,4096,rebuild,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,4096,rebuild,9,direct,工单 R00003 变更后已生效的生产超时是多少秒？,True
+stable,4096,rebuild,16,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,4096,rebuild,16,compare,工单 R00006 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,rebuild,16,plan,工单 R00045 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,rebuild,16,cause,工单 R00168 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,rebuild,16,conflict,工单 R00042 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,rebuild,16,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,4096,rebuild,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+stable,4096,rebuild,16,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,4096,rebuild,25,change,工单 R00003 生产超时变更后减去初始值是多少秒？,False
+stable,4096,rebuild,25,compare,工单 R00003 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,rebuild,25,plan,工单 R00050 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,rebuild,25,cause,工单 R00257 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,rebuild,25,conflict,工单 R00057 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,rebuild,25,missing,工单 R00003 的回滚审批人姓名是什么？,True
+stable,4096,rebuild,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+stable,4096,rebuild,25,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,4096,rebuild,32,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,4096,rebuild,32,compare,工单 R00004 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,rebuild,32,plan,工单 R00030 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+stable,4096,rebuild,32,cause,工单 R00323 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,rebuild,32,conflict,工单 R00032 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,rebuild,32,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,4096,rebuild,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+stable,4096,rebuild,32,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,4096,rebuild,39,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,4096,rebuild,39,compare,工单 R00004 和 R00006 变更后生产超时相差多少秒？取绝对值。,True
+stable,4096,rebuild,39,plan,工单 R00158 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,4096,rebuild,39,cause,工单 R00391 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,4096,rebuild,39,conflict,工单 R00157 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,4096,rebuild,39,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,4096,rebuild,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,4096,rebuild,39,direct,工单 R00006 变更后已生效的生产超时是多少秒？,True
+stable,16384,original_bm25,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+stable,16384,original_bm25,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,original_bm25,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,original_bm25,0,cause,工单 R00006 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,original_bm25,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+stable,16384,original_bm25,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+stable,16384,original_bm25,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+stable,16384,original_bm25,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,16384,original_bm25,9,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,16384,original_bm25,9,compare,工单 R00006 和 R00003 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,original_bm25,9,plan,工单 R00010 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,original_bm25,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,original_bm25,9,conflict,工单 R00017 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,original_bm25,9,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,16384,original_bm25,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,16384,original_bm25,9,direct,工单 R00003 变更后已生效的生产超时是多少秒？,True
+stable,16384,original_bm25,16,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,16384,original_bm25,16,compare,工单 R00006 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,original_bm25,16,plan,工单 R00045 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,original_bm25,16,cause,工单 R00168 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,original_bm25,16,conflict,工单 R00042 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,original_bm25,16,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,16384,original_bm25,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+stable,16384,original_bm25,16,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,16384,original_bm25,25,change,工单 R00003 生产超时变更后减去初始值是多少秒？,False
+stable,16384,original_bm25,25,compare,工单 R00003 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,original_bm25,25,plan,工单 R00050 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,original_bm25,25,cause,工单 R00257 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,original_bm25,25,conflict,工单 R00057 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,original_bm25,25,missing,工单 R00003 的回滚审批人姓名是什么？,True
+stable,16384,original_bm25,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+stable,16384,original_bm25,25,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,16384,original_bm25,32,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,16384,original_bm25,32,compare,工单 R00004 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,original_bm25,32,plan,工单 R00030 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,original_bm25,32,cause,工单 R00323 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,original_bm25,32,conflict,工单 R00032 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,original_bm25,32,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,16384,original_bm25,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+stable,16384,original_bm25,32,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,16384,original_bm25,39,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,16384,original_bm25,39,compare,工单 R00004 和 R00006 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,original_bm25,39,plan,工单 R00158 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,original_bm25,39,cause,工单 R00391 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,original_bm25,39,conflict,工单 R00157 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,original_bm25,39,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,16384,original_bm25,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,16384,original_bm25,39,direct,工单 R00006 变更后已生效的生产超时是多少秒？,True
+stable,16384,hybrid,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+stable,16384,hybrid,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,hybrid,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,hybrid,0,cause,工单 R00006 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,hybrid,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+stable,16384,hybrid,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+stable,16384,hybrid,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+stable,16384,hybrid,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,16384,hybrid,9,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,16384,hybrid,9,compare,工单 R00006 和 R00003 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,hybrid,9,plan,工单 R00010 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,hybrid,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,hybrid,9,conflict,工单 R00017 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,hybrid,9,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,16384,hybrid,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,16384,hybrid,9,direct,工单 R00003 变更后已生效的生产超时是多少秒？,True
+stable,16384,hybrid,16,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,16384,hybrid,16,compare,工单 R00006 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,hybrid,16,plan,工单 R00045 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,hybrid,16,cause,工单 R00168 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,hybrid,16,conflict,工单 R00042 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,hybrid,16,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,16384,hybrid,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+stable,16384,hybrid,16,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,16384,hybrid,25,change,工单 R00003 生产超时变更后减去初始值是多少秒？,False
+stable,16384,hybrid,25,compare,工单 R00003 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,hybrid,25,plan,工单 R00050 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,hybrid,25,cause,工单 R00257 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,hybrid,25,conflict,工单 R00057 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,hybrid,25,missing,工单 R00003 的回滚审批人姓名是什么？,True
+stable,16384,hybrid,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+stable,16384,hybrid,25,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,16384,hybrid,32,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,16384,hybrid,32,compare,工单 R00004 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,hybrid,32,plan,工单 R00030 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,hybrid,32,cause,工单 R00323 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,hybrid,32,conflict,工单 R00032 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,hybrid,32,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,16384,hybrid,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+stable,16384,hybrid,32,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,16384,hybrid,39,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,16384,hybrid,39,compare,工单 R00004 和 R00006 变更后生产超时相差多少秒？取绝对值。,False
+stable,16384,hybrid,39,plan,工单 R00158 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,hybrid,39,cause,工单 R00391 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,hybrid,39,conflict,工单 R00157 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,hybrid,39,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,16384,hybrid,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,16384,hybrid,39,direct,工单 R00006 变更后已生效的生产超时是多少秒？,True
+stable,16384,adaptive,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+stable,16384,adaptive,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,adaptive,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,adaptive,0,cause,工单 R00006 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,adaptive,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+stable,16384,adaptive,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+stable,16384,adaptive,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+stable,16384,adaptive,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,16384,adaptive,9,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,16384,adaptive,9,compare,工单 R00006 和 R00003 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,adaptive,9,plan,工单 R00010 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,adaptive,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,adaptive,9,conflict,工单 R00017 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,adaptive,9,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,16384,adaptive,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,16384,adaptive,9,direct,工单 R00003 变更后已生效的生产超时是多少秒？,True
+stable,16384,adaptive,16,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,16384,adaptive,16,compare,工单 R00006 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,adaptive,16,plan,工单 R00045 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,adaptive,16,cause,工单 R00168 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,adaptive,16,conflict,工单 R00042 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,adaptive,16,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,16384,adaptive,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+stable,16384,adaptive,16,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,16384,adaptive,25,change,工单 R00003 生产超时变更后减去初始值是多少秒？,False
+stable,16384,adaptive,25,compare,工单 R00003 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,adaptive,25,plan,工单 R00050 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,adaptive,25,cause,工单 R00257 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,adaptive,25,conflict,工单 R00057 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,adaptive,25,missing,工单 R00003 的回滚审批人姓名是什么？,True
+stable,16384,adaptive,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+stable,16384,adaptive,25,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,16384,adaptive,32,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,16384,adaptive,32,compare,工单 R00004 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,adaptive,32,plan,工单 R00030 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,adaptive,32,cause,工单 R00323 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,adaptive,32,conflict,工单 R00032 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,adaptive,32,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,16384,adaptive,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+stable,16384,adaptive,32,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,16384,adaptive,39,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,16384,adaptive,39,compare,工单 R00004 和 R00006 变更后生产超时相差多少秒？取绝对值。,False
+stable,16384,adaptive,39,plan,工单 R00158 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,adaptive,39,cause,工单 R00391 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,adaptive,39,conflict,工单 R00157 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,adaptive,39,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,16384,adaptive,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,16384,adaptive,39,direct,工单 R00006 变更后已生效的生产超时是多少秒？,True
+stable,16384,lru,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+stable,16384,lru,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,lru,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,lru,0,cause,工单 R00006 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,lru,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+stable,16384,lru,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+stable,16384,lru,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+stable,16384,lru,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,16384,lru,9,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,16384,lru,9,compare,工单 R00006 和 R00003 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,lru,9,plan,工单 R00010 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,lru,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,lru,9,conflict,工单 R00017 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,lru,9,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,16384,lru,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,16384,lru,9,direct,工单 R00003 变更后已生效的生产超时是多少秒？,True
+stable,16384,lru,16,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,16384,lru,16,compare,工单 R00006 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,lru,16,plan,工单 R00045 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,lru,16,cause,工单 R00168 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,lru,16,conflict,工单 R00042 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+stable,16384,lru,16,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,16384,lru,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+stable,16384,lru,16,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,16384,lru,25,change,工单 R00003 生产超时变更后减去初始值是多少秒？,False
+stable,16384,lru,25,compare,工单 R00003 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,lru,25,plan,工单 R00050 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,lru,25,cause,工单 R00257 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,lru,25,conflict,工单 R00057 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,lru,25,missing,工单 R00003 的回滚审批人姓名是什么？,True
+stable,16384,lru,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+stable,16384,lru,25,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,16384,lru,32,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,16384,lru,32,compare,工单 R00004 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,lru,32,plan,工单 R00030 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,lru,32,cause,工单 R00323 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,lru,32,conflict,工单 R00032 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+stable,16384,lru,32,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,16384,lru,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+stable,16384,lru,32,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,16384,lru,39,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,16384,lru,39,compare,工单 R00004 和 R00006 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,lru,39,plan,工单 R00158 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,lru,39,cause,工单 R00391 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,lru,39,conflict,工单 R00157 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+stable,16384,lru,39,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,16384,lru,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,16384,lru,39,direct,工单 R00006 变更后已生效的生产超时是多少秒？,True
+stable,16384,lfu,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+stable,16384,lfu,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,lfu,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,lfu,0,cause,工单 R00006 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,lfu,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+stable,16384,lfu,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+stable,16384,lfu,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+stable,16384,lfu,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,16384,lfu,9,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,16384,lfu,9,compare,工单 R00006 和 R00003 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,lfu,9,plan,工单 R00010 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,lfu,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,lfu,9,conflict,工单 R00017 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,lfu,9,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,16384,lfu,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,16384,lfu,9,direct,工单 R00003 变更后已生效的生产超时是多少秒？,True
+stable,16384,lfu,16,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,16384,lfu,16,compare,工单 R00006 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,lfu,16,plan,工单 R00045 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,lfu,16,cause,工单 R00168 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,lfu,16,conflict,工单 R00042 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,lfu,16,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,16384,lfu,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+stable,16384,lfu,16,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,16384,lfu,25,change,工单 R00003 生产超时变更后减去初始值是多少秒？,False
+stable,16384,lfu,25,compare,工单 R00003 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,lfu,25,plan,工单 R00050 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,lfu,25,cause,工单 R00257 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,lfu,25,conflict,工单 R00057 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,lfu,25,missing,工单 R00003 的回滚审批人姓名是什么？,True
+stable,16384,lfu,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+stable,16384,lfu,25,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,16384,lfu,32,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,16384,lfu,32,compare,工单 R00004 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,lfu,32,plan,工单 R00030 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,lfu,32,cause,工单 R00323 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,lfu,32,conflict,工单 R00032 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,lfu,32,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,16384,lfu,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+stable,16384,lfu,32,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,16384,lfu,39,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,16384,lfu,39,compare,工单 R00004 和 R00006 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,lfu,39,plan,工单 R00158 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,lfu,39,cause,工单 R00391 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,lfu,39,conflict,工单 R00157 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,lfu,39,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,16384,lfu,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,16384,lfu,39,direct,工单 R00006 变更后已生效的生产超时是多少秒？,True
+stable,16384,rebuild,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+stable,16384,rebuild,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,rebuild,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,rebuild,0,cause,工单 R00006 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,rebuild,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+stable,16384,rebuild,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+stable,16384,rebuild,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+stable,16384,rebuild,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,16384,rebuild,9,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,16384,rebuild,9,compare,工单 R00006 和 R00003 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,rebuild,9,plan,工单 R00010 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,rebuild,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,rebuild,9,conflict,工单 R00017 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,rebuild,9,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,16384,rebuild,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,16384,rebuild,9,direct,工单 R00003 变更后已生效的生产超时是多少秒？,True
+stable,16384,rebuild,16,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,16384,rebuild,16,compare,工单 R00006 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,rebuild,16,plan,工单 R00045 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,rebuild,16,cause,工单 R00168 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,rebuild,16,conflict,工单 R00042 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+stable,16384,rebuild,16,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,16384,rebuild,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+stable,16384,rebuild,16,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,16384,rebuild,25,change,工单 R00003 生产超时变更后减去初始值是多少秒？,False
+stable,16384,rebuild,25,compare,工单 R00003 和 R00000 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,rebuild,25,plan,工单 R00050 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,rebuild,25,cause,工单 R00257 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,rebuild,25,conflict,工单 R00057 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,rebuild,25,missing,工单 R00003 的回滚审批人姓名是什么？,True
+stable,16384,rebuild,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+stable,16384,rebuild,25,direct,工单 R00000 变更后已生效的生产超时是多少秒？,True
+stable,16384,rebuild,32,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,16384,rebuild,32,compare,工单 R00004 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,rebuild,32,plan,工单 R00030 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,rebuild,32,cause,工单 R00323 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,rebuild,32,conflict,工单 R00032 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+stable,16384,rebuild,32,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,16384,rebuild,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+stable,16384,rebuild,32,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,16384,rebuild,39,change,工单 R00004 生产超时变更后减去初始值是多少秒？,True
+stable,16384,rebuild,39,compare,工单 R00004 和 R00006 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,rebuild,39,plan,工单 R00158 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,rebuild,39,cause,工单 R00391 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,rebuild,39,conflict,工单 R00157 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,rebuild,39,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,16384,rebuild,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,16384,rebuild,39,direct,工单 R00006 变更后已生效的生产超时是多少秒？,True
+stable,16384,recent,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+stable,16384,recent,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,recent,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,recent,0,cause,工单 R00006 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,recent,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+stable,16384,recent,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+stable,16384,recent,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+stable,16384,recent,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+stable,16384,recent,9,change,工单 R00006 生产超时变更后减去初始值是多少秒？,True
+stable,16384,recent,9,compare,工单 R00006 和 R00003 变更后生产超时相差多少秒？取绝对值。,True
+stable,16384,recent,9,plan,工单 R00010 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+stable,16384,recent,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,recent,9,conflict,工单 R00017 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,recent,9,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,16384,recent,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+stable,16384,recent,9,direct,工单 R00003 变更后已生效的生产超时是多少秒？,True
+stable,16384,recent,16,change,工单 R00006 生产超时变更后减去初始值是多少秒？,False
+stable,16384,recent,16,compare,工单 R00006 和 R00000 变更后生产超时相差多少秒？取绝对值。,False
+stable,16384,recent,16,plan,工单 R00045 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+stable,16384,recent,16,cause,工单 R00168 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,recent,16,conflict,工单 R00042 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,recent,16,missing,工单 R00006 的回滚审批人姓名是什么？,True
+stable,16384,recent,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,False
+stable,16384,recent,16,direct,工单 R00000 变更后已生效的生产超时是多少秒？,False
+stable,16384,recent,25,change,工单 R00003 生产超时变更后减去初始值是多少秒？,False
+stable,16384,recent,25,compare,工单 R00003 和 R00000 变更后生产超时相差多少秒？取绝对值。,False
+stable,16384,recent,25,plan,工单 R00050 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+stable,16384,recent,25,cause,工单 R00257 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,recent,25,conflict,工单 R00057 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,recent,25,missing,工单 R00003 的回滚审批人姓名是什么？,True
+stable,16384,recent,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,False
+stable,16384,recent,25,direct,工单 R00000 变更后已生效的生产超时是多少秒？,False
+stable,16384,recent,32,change,工单 R00004 生产超时变更后减去初始值是多少秒？,False
+stable,16384,recent,32,compare,工单 R00004 和 R00001 变更后生产超时相差多少秒？取绝对值。,False
+stable,16384,recent,32,plan,工单 R00030 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+stable,16384,recent,32,cause,工单 R00323 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,recent,32,conflict,工单 R00032 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,recent,32,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,16384,recent,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,False
+stable,16384,recent,32,direct,工单 R00001 变更后已生效的生产超时是多少秒？,False
+stable,16384,recent,39,change,工单 R00004 生产超时变更后减去初始值是多少秒？,False
+stable,16384,recent,39,compare,工单 R00004 和 R00006 变更后生产超时相差多少秒？取绝对值。,False
+stable,16384,recent,39,plan,工单 R00158 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+stable,16384,recent,39,cause,工单 R00391 生产超时变更的原因是什么？用原文四个汉字。,True
+stable,16384,recent,39,conflict,工单 R00157 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+stable,16384,recent,39,missing,工单 R00004 的回滚审批人姓名是什么？,True
+stable,16384,recent,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,False
+stable,16384,recent,39,direct,工单 R00006 变更后已生效的生产超时是多少秒？,False
+shift,4096,hybrid,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+shift,4096,hybrid,0,compare,工单 R00000 和 R00004 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,hybrid,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,hybrid,0,cause,工单 R00008 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,hybrid,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+shift,4096,hybrid,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+shift,4096,hybrid,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+shift,4096,hybrid,0,direct,工单 R00004 变更后已生效的生产超时是多少秒？,True
+shift,4096,hybrid,9,change,工单 R00054 生产超时变更后减去初始值是多少秒？,False
+shift,4096,hybrid,9,compare,工单 R00054 和 R00055 变更后生产超时相差多少秒？取绝对值。,False
+shift,4096,hybrid,9,plan,工单 R00067 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,hybrid,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,hybrid,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,hybrid,9,missing,工单 R00054 的回滚审批人姓名是什么？,True
+shift,4096,hybrid,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,4096,hybrid,9,direct,工单 R00055 变更后已生效的生产超时是多少秒？,True
+shift,4096,hybrid,16,change,工单 R00151 生产超时变更后减去初始值是多少秒？,True
+shift,4096,hybrid,16,compare,工单 R00151 和 R00152 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,hybrid,16,plan,工单 R00136 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,hybrid,16,cause,工单 R00166 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,hybrid,16,conflict,工单 R00132 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,hybrid,16,missing,工单 R00151 的回滚审批人姓名是什么？,True
+shift,4096,hybrid,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+shift,4096,hybrid,16,direct,工单 R00152 变更后已生效的生产超时是多少秒？,True
+shift,4096,hybrid,25,change,工单 R00251 生产超时变更后减去初始值是多少秒？,True
+shift,4096,hybrid,25,compare,工单 R00251 和 R00250 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,hybrid,25,plan,工单 R00124 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,hybrid,25,cause,工单 R00259 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,hybrid,25,conflict,工单 R00127 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,hybrid,25,missing,工单 R00251 的回滚审批人姓名是什么？,True
+shift,4096,hybrid,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+shift,4096,hybrid,25,direct,工单 R00250 变更后已生效的生产超时是多少秒？,True
+shift,4096,hybrid,32,change,工单 R00304 生产超时变更后减去初始值是多少秒？,False
+shift,4096,hybrid,32,compare,工单 R00304 和 R00300 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,hybrid,32,plan,工单 R00058 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,hybrid,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,hybrid,32,conflict,工单 R00052 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,hybrid,32,missing,工单 R00304 的回滚审批人姓名是什么？,True
+shift,4096,hybrid,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+shift,4096,hybrid,32,direct,工单 R00300 变更后已生效的生产超时是多少秒？,True
+shift,4096,hybrid,39,change,工单 R00350 生产超时变更后减去初始值是多少秒？,False
+shift,4096,hybrid,39,compare,工单 R00350 和 R00351 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,hybrid,39,plan,工单 R00027 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,hybrid,39,cause,工单 R00398 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,hybrid,39,conflict,工单 R00027 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,hybrid,39,missing,工单 R00350 的回滚审批人姓名是什么？,True
+shift,4096,hybrid,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,4096,hybrid,39,direct,工单 R00351 变更后已生效的生产超时是多少秒？,True
+shift,4096,adaptive,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+shift,4096,adaptive,0,compare,工单 R00000 和 R00004 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,adaptive,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,adaptive,0,cause,工单 R00008 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,adaptive,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+shift,4096,adaptive,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+shift,4096,adaptive,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+shift,4096,adaptive,0,direct,工单 R00004 变更后已生效的生产超时是多少秒？,True
+shift,4096,adaptive,9,change,工单 R00054 生产超时变更后减去初始值是多少秒？,False
+shift,4096,adaptive,9,compare,工单 R00054 和 R00055 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,adaptive,9,plan,工单 R00067 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,adaptive,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,adaptive,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,adaptive,9,missing,工单 R00054 的回滚审批人姓名是什么？,True
+shift,4096,adaptive,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,4096,adaptive,9,direct,工单 R00055 变更后已生效的生产超时是多少秒？,True
+shift,4096,adaptive,16,change,工单 R00151 生产超时变更后减去初始值是多少秒？,True
+shift,4096,adaptive,16,compare,工单 R00151 和 R00152 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,adaptive,16,plan,工单 R00136 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,adaptive,16,cause,工单 R00166 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,adaptive,16,conflict,工单 R00132 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,adaptive,16,missing,工单 R00151 的回滚审批人姓名是什么？,True
+shift,4096,adaptive,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+shift,4096,adaptive,16,direct,工单 R00152 变更后已生效的生产超时是多少秒？,True
+shift,4096,adaptive,25,change,工单 R00251 生产超时变更后减去初始值是多少秒？,True
+shift,4096,adaptive,25,compare,工单 R00251 和 R00250 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,adaptive,25,plan,工单 R00124 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,adaptive,25,cause,工单 R00259 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,adaptive,25,conflict,工单 R00127 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,adaptive,25,missing,工单 R00251 的回滚审批人姓名是什么？,True
+shift,4096,adaptive,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+shift,4096,adaptive,25,direct,工单 R00250 变更后已生效的生产超时是多少秒？,True
+shift,4096,adaptive,32,change,工单 R00304 生产超时变更后减去初始值是多少秒？,False
+shift,4096,adaptive,32,compare,工单 R00304 和 R00300 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,adaptive,32,plan,工单 R00058 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,adaptive,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,adaptive,32,conflict,工单 R00052 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,adaptive,32,missing,工单 R00304 的回滚审批人姓名是什么？,True
+shift,4096,adaptive,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+shift,4096,adaptive,32,direct,工单 R00300 变更后已生效的生产超时是多少秒？,True
+shift,4096,adaptive,39,change,工单 R00350 生产超时变更后减去初始值是多少秒？,False
+shift,4096,adaptive,39,compare,工单 R00350 和 R00351 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,adaptive,39,plan,工单 R00027 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,adaptive,39,cause,工单 R00398 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,adaptive,39,conflict,工单 R00027 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,adaptive,39,missing,工单 R00350 的回滚审批人姓名是什么？,True
+shift,4096,adaptive,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,4096,adaptive,39,direct,工单 R00351 变更后已生效的生产超时是多少秒？,True
+shift,4096,lru,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+shift,4096,lru,0,compare,工单 R00000 和 R00004 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,lru,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,lru,0,cause,工单 R00008 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,lru,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+shift,4096,lru,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+shift,4096,lru,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+shift,4096,lru,0,direct,工单 R00004 变更后已生效的生产超时是多少秒？,True
+shift,4096,lru,9,change,工单 R00054 生产超时变更后减去初始值是多少秒？,False
+shift,4096,lru,9,compare,工单 R00054 和 R00055 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,lru,9,plan,工单 R00067 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,lru,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,lru,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,lru,9,missing,工单 R00054 的回滚审批人姓名是什么？,True
+shift,4096,lru,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,4096,lru,9,direct,工单 R00055 变更后已生效的生产超时是多少秒？,True
+shift,4096,lru,16,change,工单 R00151 生产超时变更后减去初始值是多少秒？,True
+shift,4096,lru,16,compare,工单 R00151 和 R00152 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,lru,16,plan,工单 R00136 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,lru,16,cause,工单 R00166 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,lru,16,conflict,工单 R00132 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,lru,16,missing,工单 R00151 的回滚审批人姓名是什么？,True
+shift,4096,lru,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+shift,4096,lru,16,direct,工单 R00152 变更后已生效的生产超时是多少秒？,True
+shift,4096,lru,25,change,工单 R00251 生产超时变更后减去初始值是多少秒？,True
+shift,4096,lru,25,compare,工单 R00251 和 R00250 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,lru,25,plan,工单 R00124 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,lru,25,cause,工单 R00259 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,lru,25,conflict,工单 R00127 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,lru,25,missing,工单 R00251 的回滚审批人姓名是什么？,True
+shift,4096,lru,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+shift,4096,lru,25,direct,工单 R00250 变更后已生效的生产超时是多少秒？,True
+shift,4096,lru,32,change,工单 R00304 生产超时变更后减去初始值是多少秒？,False
+shift,4096,lru,32,compare,工单 R00304 和 R00300 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,lru,32,plan,工单 R00058 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,lru,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,lru,32,conflict,工单 R00052 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,lru,32,missing,工单 R00304 的回滚审批人姓名是什么？,True
+shift,4096,lru,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+shift,4096,lru,32,direct,工单 R00300 变更后已生效的生产超时是多少秒？,True
+shift,4096,lru,39,change,工单 R00350 生产超时变更后减去初始值是多少秒？,False
+shift,4096,lru,39,compare,工单 R00350 和 R00351 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,lru,39,plan,工单 R00027 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,lru,39,cause,工单 R00398 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,lru,39,conflict,工单 R00027 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,lru,39,missing,工单 R00350 的回滚审批人姓名是什么？,True
+shift,4096,lru,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,4096,lru,39,direct,工单 R00351 变更后已生效的生产超时是多少秒？,True
+shift,4096,lfu,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+shift,4096,lfu,0,compare,工单 R00000 和 R00004 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,lfu,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,lfu,0,cause,工单 R00008 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,lfu,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+shift,4096,lfu,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+shift,4096,lfu,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+shift,4096,lfu,0,direct,工单 R00004 变更后已生效的生产超时是多少秒？,True
+shift,4096,lfu,9,change,工单 R00054 生产超时变更后减去初始值是多少秒？,False
+shift,4096,lfu,9,compare,工单 R00054 和 R00055 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,lfu,9,plan,工单 R00067 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,lfu,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,lfu,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,lfu,9,missing,工单 R00054 的回滚审批人姓名是什么？,True
+shift,4096,lfu,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,4096,lfu,9,direct,工单 R00055 变更后已生效的生产超时是多少秒？,True
+shift,4096,lfu,16,change,工单 R00151 生产超时变更后减去初始值是多少秒？,True
+shift,4096,lfu,16,compare,工单 R00151 和 R00152 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,lfu,16,plan,工单 R00136 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,lfu,16,cause,工单 R00166 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,lfu,16,conflict,工单 R00132 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,lfu,16,missing,工单 R00151 的回滚审批人姓名是什么？,True
+shift,4096,lfu,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+shift,4096,lfu,16,direct,工单 R00152 变更后已生效的生产超时是多少秒？,True
+shift,4096,lfu,25,change,工单 R00251 生产超时变更后减去初始值是多少秒？,True
+shift,4096,lfu,25,compare,工单 R00251 和 R00250 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,lfu,25,plan,工单 R00124 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,lfu,25,cause,工单 R00259 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,lfu,25,conflict,工单 R00127 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,lfu,25,missing,工单 R00251 的回滚审批人姓名是什么？,True
+shift,4096,lfu,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+shift,4096,lfu,25,direct,工单 R00250 变更后已生效的生产超时是多少秒？,True
+shift,4096,lfu,32,change,工单 R00304 生产超时变更后减去初始值是多少秒？,False
+shift,4096,lfu,32,compare,工单 R00304 和 R00300 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,lfu,32,plan,工单 R00058 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,lfu,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,lfu,32,conflict,工单 R00052 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,lfu,32,missing,工单 R00304 的回滚审批人姓名是什么？,True
+shift,4096,lfu,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+shift,4096,lfu,32,direct,工单 R00300 变更后已生效的生产超时是多少秒？,True
+shift,4096,lfu,39,change,工单 R00350 生产超时变更后减去初始值是多少秒？,False
+shift,4096,lfu,39,compare,工单 R00350 和 R00351 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,lfu,39,plan,工单 R00027 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,lfu,39,cause,工单 R00398 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,lfu,39,conflict,工单 R00027 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,lfu,39,missing,工单 R00350 的回滚审批人姓名是什么？,True
+shift,4096,lfu,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,4096,lfu,39,direct,工单 R00351 变更后已生效的生产超时是多少秒？,True
+shift,4096,rebuild,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+shift,4096,rebuild,0,compare,工单 R00000 和 R00004 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,rebuild,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,rebuild,0,cause,工单 R00008 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,rebuild,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+shift,4096,rebuild,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+shift,4096,rebuild,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+shift,4096,rebuild,0,direct,工单 R00004 变更后已生效的生产超时是多少秒？,True
+shift,4096,rebuild,9,change,工单 R00054 生产超时变更后减去初始值是多少秒？,False
+shift,4096,rebuild,9,compare,工单 R00054 和 R00055 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,rebuild,9,plan,工单 R00067 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,rebuild,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,rebuild,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,rebuild,9,missing,工单 R00054 的回滚审批人姓名是什么？,True
+shift,4096,rebuild,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,4096,rebuild,9,direct,工单 R00055 变更后已生效的生产超时是多少秒？,True
+shift,4096,rebuild,16,change,工单 R00151 生产超时变更后减去初始值是多少秒？,True
+shift,4096,rebuild,16,compare,工单 R00151 和 R00152 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,rebuild,16,plan,工单 R00136 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,rebuild,16,cause,工单 R00166 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,rebuild,16,conflict,工单 R00132 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,rebuild,16,missing,工单 R00151 的回滚审批人姓名是什么？,True
+shift,4096,rebuild,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+shift,4096,rebuild,16,direct,工单 R00152 变更后已生效的生产超时是多少秒？,True
+shift,4096,rebuild,25,change,工单 R00251 生产超时变更后减去初始值是多少秒？,False
+shift,4096,rebuild,25,compare,工单 R00251 和 R00250 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,rebuild,25,plan,工单 R00124 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,rebuild,25,cause,工单 R00259 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,rebuild,25,conflict,工单 R00127 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,rebuild,25,missing,工单 R00251 的回滚审批人姓名是什么？,True
+shift,4096,rebuild,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+shift,4096,rebuild,25,direct,工单 R00250 变更后已生效的生产超时是多少秒？,True
+shift,4096,rebuild,32,change,工单 R00304 生产超时变更后减去初始值是多少秒？,False
+shift,4096,rebuild,32,compare,工单 R00304 和 R00300 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,rebuild,32,plan,工单 R00058 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,rebuild,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,rebuild,32,conflict,工单 R00052 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,rebuild,32,missing,工单 R00304 的回滚审批人姓名是什么？,True
+shift,4096,rebuild,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+shift,4096,rebuild,32,direct,工单 R00300 变更后已生效的生产超时是多少秒？,True
+shift,4096,rebuild,39,change,工单 R00350 生产超时变更后减去初始值是多少秒？,False
+shift,4096,rebuild,39,compare,工单 R00350 和 R00351 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,rebuild,39,plan,工单 R00027 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,rebuild,39,cause,工单 R00398 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,rebuild,39,conflict,工单 R00027 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,rebuild,39,missing,工单 R00350 的回滚审批人姓名是什么？,True
+shift,4096,rebuild,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,4096,rebuild,39,direct,工单 R00351 变更后已生效的生产超时是多少秒？,True
+shift,4096,recent,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+shift,4096,recent,0,compare,工单 R00000 和 R00004 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,recent,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,recent,0,cause,工单 R00008 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,recent,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+shift,4096,recent,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+shift,4096,recent,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+shift,4096,recent,0,direct,工单 R00004 变更后已生效的生产超时是多少秒？,True
+shift,4096,recent,9,change,工单 R00054 生产超时变更后减去初始值是多少秒？,False
+shift,4096,recent,9,compare,工单 R00054 和 R00055 变更后生产超时相差多少秒？取绝对值。,False
+shift,4096,recent,9,plan,工单 R00067 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+shift,4096,recent,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,recent,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,recent,9,missing,工单 R00054 的回滚审批人姓名是什么？,True
+shift,4096,recent,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,False
+shift,4096,recent,9,direct,工单 R00055 变更后已生效的生产超时是多少秒？,False
+shift,4096,recent,16,change,工单 R00151 生产超时变更后减去初始值是多少秒？,True
+shift,4096,recent,16,compare,工单 R00151 和 R00152 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,recent,16,plan,工单 R00136 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+shift,4096,recent,16,cause,工单 R00166 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,recent,16,conflict,工单 R00132 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,recent,16,missing,工单 R00151 的回滚审批人姓名是什么？,True
+shift,4096,recent,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,False
+shift,4096,recent,16,direct,工单 R00152 变更后已生效的生产超时是多少秒？,True
+shift,4096,recent,25,change,工单 R00251 生产超时变更后减去初始值是多少秒？,True
+shift,4096,recent,25,compare,工单 R00251 和 R00250 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,recent,25,plan,工单 R00124 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+shift,4096,recent,25,cause,工单 R00259 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,recent,25,conflict,工单 R00127 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,recent,25,missing,工单 R00251 的回滚审批人姓名是什么？,True
+shift,4096,recent,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,False
+shift,4096,recent,25,direct,工单 R00250 变更后已生效的生产超时是多少秒？,True
+shift,4096,recent,32,change,工单 R00304 生产超时变更后减去初始值是多少秒？,False
+shift,4096,recent,32,compare,工单 R00304 和 R00300 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,recent,32,plan,工单 R00058 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+shift,4096,recent,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,recent,32,conflict,工单 R00052 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,recent,32,missing,工单 R00304 的回滚审批人姓名是什么？,True
+shift,4096,recent,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,False
+shift,4096,recent,32,direct,工单 R00300 变更后已生效的生产超时是多少秒？,True
+shift,4096,recent,39,change,工单 R00350 生产超时变更后减去初始值是多少秒？,False
+shift,4096,recent,39,compare,工单 R00350 和 R00351 变更后生产超时相差多少秒？取绝对值。,False
+shift,4096,recent,39,plan,工单 R00027 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+shift,4096,recent,39,cause,工单 R00398 生产超时变更的原因是什么？用原文四个汉字。,False
+shift,4096,recent,39,conflict,工单 R00027 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,recent,39,missing,工单 R00350 的回滚审批人姓名是什么？,True
+shift,4096,recent,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,False
+shift,4096,recent,39,direct,工单 R00351 变更后已生效的生产超时是多少秒？,False
+shift,4096,original_bm25,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+shift,4096,original_bm25,0,compare,工单 R00000 和 R00004 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,original_bm25,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,original_bm25,0,cause,工单 R00008 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,original_bm25,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+shift,4096,original_bm25,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+shift,4096,original_bm25,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+shift,4096,original_bm25,0,direct,工单 R00004 变更后已生效的生产超时是多少秒？,True
+shift,4096,original_bm25,9,change,工单 R00054 生产超时变更后减去初始值是多少秒？,False
+shift,4096,original_bm25,9,compare,工单 R00054 和 R00055 变更后生产超时相差多少秒？取绝对值。,False
+shift,4096,original_bm25,9,plan,工单 R00067 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,original_bm25,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,original_bm25,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,original_bm25,9,missing,工单 R00054 的回滚审批人姓名是什么？,True
+shift,4096,original_bm25,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,4096,original_bm25,9,direct,工单 R00055 变更后已生效的生产超时是多少秒？,True
+shift,4096,original_bm25,16,change,工单 R00151 生产超时变更后减去初始值是多少秒？,True
+shift,4096,original_bm25,16,compare,工单 R00151 和 R00152 变更后生产超时相差多少秒？取绝对值。,False
+shift,4096,original_bm25,16,plan,工单 R00136 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,original_bm25,16,cause,工单 R00166 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,original_bm25,16,conflict,工单 R00132 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,original_bm25,16,missing,工单 R00151 的回滚审批人姓名是什么？,True
+shift,4096,original_bm25,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+shift,4096,original_bm25,16,direct,工单 R00152 变更后已生效的生产超时是多少秒？,True
+shift,4096,original_bm25,25,change,工单 R00251 生产超时变更后减去初始值是多少秒？,True
+shift,4096,original_bm25,25,compare,工单 R00251 和 R00250 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,original_bm25,25,plan,工单 R00124 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,original_bm25,25,cause,工单 R00259 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,original_bm25,25,conflict,工单 R00127 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,original_bm25,25,missing,工单 R00251 的回滚审批人姓名是什么？,True
+shift,4096,original_bm25,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+shift,4096,original_bm25,25,direct,工单 R00250 变更后已生效的生产超时是多少秒？,True
+shift,4096,original_bm25,32,change,工单 R00304 生产超时变更后减去初始值是多少秒？,False
+shift,4096,original_bm25,32,compare,工单 R00304 和 R00300 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,original_bm25,32,plan,工单 R00058 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,original_bm25,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,original_bm25,32,conflict,工单 R00052 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,original_bm25,32,missing,工单 R00304 的回滚审批人姓名是什么？,True
+shift,4096,original_bm25,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+shift,4096,original_bm25,32,direct,工单 R00300 变更后已生效的生产超时是多少秒？,True
+shift,4096,original_bm25,39,change,工单 R00350 生产超时变更后减去初始值是多少秒？,False
+shift,4096,original_bm25,39,compare,工单 R00350 和 R00351 变更后生产超时相差多少秒？取绝对值。,True
+shift,4096,original_bm25,39,plan,工单 R00027 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,4096,original_bm25,39,cause,工单 R00398 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,4096,original_bm25,39,conflict,工单 R00027 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,4096,original_bm25,39,missing,工单 R00350 的回滚审批人姓名是什么？,True
+shift,4096,original_bm25,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,4096,original_bm25,39,direct,工单 R00351 变更后已生效的生产超时是多少秒？,True
+shift,16384,adaptive,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+shift,16384,adaptive,0,compare,工单 R00000 和 R00004 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,adaptive,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,adaptive,0,cause,工单 R00008 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,adaptive,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+shift,16384,adaptive,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+shift,16384,adaptive,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+shift,16384,adaptive,0,direct,工单 R00004 变更后已生效的生产超时是多少秒？,True
+shift,16384,adaptive,9,change,工单 R00054 生产超时变更后减去初始值是多少秒？,False
+shift,16384,adaptive,9,compare,工单 R00054 和 R00055 变更后生产超时相差多少秒？取绝对值。,False
+shift,16384,adaptive,9,plan,工单 R00067 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,adaptive,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,adaptive,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,adaptive,9,missing,工单 R00054 的回滚审批人姓名是什么？,True
+shift,16384,adaptive,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,16384,adaptive,9,direct,工单 R00055 变更后已生效的生产超时是多少秒？,True
+shift,16384,adaptive,16,change,工单 R00151 生产超时变更后减去初始值是多少秒？,True
+shift,16384,adaptive,16,compare,工单 R00151 和 R00152 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,adaptive,16,plan,工单 R00136 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,adaptive,16,cause,工单 R00166 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,adaptive,16,conflict,工单 R00132 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,adaptive,16,missing,工单 R00151 的回滚审批人姓名是什么？,True
+shift,16384,adaptive,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+shift,16384,adaptive,16,direct,工单 R00152 变更后已生效的生产超时是多少秒？,True
+shift,16384,adaptive,25,change,工单 R00251 生产超时变更后减去初始值是多少秒？,True
+shift,16384,adaptive,25,compare,工单 R00251 和 R00250 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,adaptive,25,plan,工单 R00124 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,adaptive,25,cause,工单 R00259 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,adaptive,25,conflict,工单 R00127 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,adaptive,25,missing,工单 R00251 的回滚审批人姓名是什么？,True
+shift,16384,adaptive,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+shift,16384,adaptive,25,direct,工单 R00250 变更后已生效的生产超时是多少秒？,True
+shift,16384,adaptive,32,change,工单 R00304 生产超时变更后减去初始值是多少秒？,False
+shift,16384,adaptive,32,compare,工单 R00304 和 R00300 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,adaptive,32,plan,工单 R00058 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,adaptive,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,adaptive,32,conflict,工单 R00052 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,adaptive,32,missing,工单 R00304 的回滚审批人姓名是什么？,True
+shift,16384,adaptive,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+shift,16384,adaptive,32,direct,工单 R00300 变更后已生效的生产超时是多少秒？,True
+shift,16384,adaptive,39,change,工单 R00350 生产超时变更后减去初始值是多少秒？,False
+shift,16384,adaptive,39,compare,工单 R00350 和 R00351 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,adaptive,39,plan,工单 R00027 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,adaptive,39,cause,工单 R00398 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,adaptive,39,conflict,工单 R00027 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,adaptive,39,missing,工单 R00350 的回滚审批人姓名是什么？,True
+shift,16384,adaptive,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,16384,adaptive,39,direct,工单 R00351 变更后已生效的生产超时是多少秒？,True
+shift,16384,lru,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+shift,16384,lru,0,compare,工单 R00000 和 R00004 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,lru,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,lru,0,cause,工单 R00008 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,lru,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+shift,16384,lru,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+shift,16384,lru,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+shift,16384,lru,0,direct,工单 R00004 变更后已生效的生产超时是多少秒？,True
+shift,16384,lru,9,change,工单 R00054 生产超时变更后减去初始值是多少秒？,False
+shift,16384,lru,9,compare,工单 R00054 和 R00055 变更后生产超时相差多少秒？取绝对值。,False
+shift,16384,lru,9,plan,工单 R00067 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,lru,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,lru,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,lru,9,missing,工单 R00054 的回滚审批人姓名是什么？,True
+shift,16384,lru,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,16384,lru,9,direct,工单 R00055 变更后已生效的生产超时是多少秒？,True
+shift,16384,lru,16,change,工单 R00151 生产超时变更后减去初始值是多少秒？,True
+shift,16384,lru,16,compare,工单 R00151 和 R00152 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,lru,16,plan,工单 R00136 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,lru,16,cause,工单 R00166 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,lru,16,conflict,工单 R00132 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,lru,16,missing,工单 R00151 的回滚审批人姓名是什么？,True
+shift,16384,lru,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+shift,16384,lru,16,direct,工单 R00152 变更后已生效的生产超时是多少秒？,True
+shift,16384,lru,25,change,工单 R00251 生产超时变更后减去初始值是多少秒？,True
+shift,16384,lru,25,compare,工单 R00251 和 R00250 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,lru,25,plan,工单 R00124 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,lru,25,cause,工单 R00259 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,lru,25,conflict,工单 R00127 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+shift,16384,lru,25,missing,工单 R00251 的回滚审批人姓名是什么？,True
+shift,16384,lru,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+shift,16384,lru,25,direct,工单 R00250 变更后已生效的生产超时是多少秒？,True
+shift,16384,lru,32,change,工单 R00304 生产超时变更后减去初始值是多少秒？,False
+shift,16384,lru,32,compare,工单 R00304 和 R00300 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,lru,32,plan,工单 R00058 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,lru,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,lru,32,conflict,工单 R00052 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+shift,16384,lru,32,missing,工单 R00304 的回滚审批人姓名是什么？,True
+shift,16384,lru,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+shift,16384,lru,32,direct,工单 R00300 变更后已生效的生产超时是多少秒？,True
+shift,16384,lru,39,change,工单 R00350 生产超时变更后减去初始值是多少秒？,False
+shift,16384,lru,39,compare,工单 R00350 和 R00351 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,lru,39,plan,工单 R00027 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,lru,39,cause,工单 R00398 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,lru,39,conflict,工单 R00027 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,lru,39,missing,工单 R00350 的回滚审批人姓名是什么？,True
+shift,16384,lru,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,16384,lru,39,direct,工单 R00351 变更后已生效的生产超时是多少秒？,True
+shift,16384,lfu,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+shift,16384,lfu,0,compare,工单 R00000 和 R00004 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,lfu,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,lfu,0,cause,工单 R00008 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,lfu,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+shift,16384,lfu,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+shift,16384,lfu,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+shift,16384,lfu,0,direct,工单 R00004 变更后已生效的生产超时是多少秒？,True
+shift,16384,lfu,9,change,工单 R00054 生产超时变更后减去初始值是多少秒？,False
+shift,16384,lfu,9,compare,工单 R00054 和 R00055 变更后生产超时相差多少秒？取绝对值。,False
+shift,16384,lfu,9,plan,工单 R00067 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,lfu,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,lfu,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,lfu,9,missing,工单 R00054 的回滚审批人姓名是什么？,True
+shift,16384,lfu,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,16384,lfu,9,direct,工单 R00055 变更后已生效的生产超时是多少秒？,True
+shift,16384,lfu,16,change,工单 R00151 生产超时变更后减去初始值是多少秒？,True
+shift,16384,lfu,16,compare,工单 R00151 和 R00152 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,lfu,16,plan,工单 R00136 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,lfu,16,cause,工单 R00166 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,lfu,16,conflict,工单 R00132 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,lfu,16,missing,工单 R00151 的回滚审批人姓名是什么？,True
+shift,16384,lfu,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+shift,16384,lfu,16,direct,工单 R00152 变更后已生效的生产超时是多少秒？,True
+shift,16384,lfu,25,change,工单 R00251 生产超时变更后减去初始值是多少秒？,True
+shift,16384,lfu,25,compare,工单 R00251 和 R00250 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,lfu,25,plan,工单 R00124 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,lfu,25,cause,工单 R00259 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,lfu,25,conflict,工单 R00127 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,lfu,25,missing,工单 R00251 的回滚审批人姓名是什么？,True
+shift,16384,lfu,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+shift,16384,lfu,25,direct,工单 R00250 变更后已生效的生产超时是多少秒？,True
+shift,16384,lfu,32,change,工单 R00304 生产超时变更后减去初始值是多少秒？,False
+shift,16384,lfu,32,compare,工单 R00304 和 R00300 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,lfu,32,plan,工单 R00058 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,lfu,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,lfu,32,conflict,工单 R00052 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,lfu,32,missing,工单 R00304 的回滚审批人姓名是什么？,True
+shift,16384,lfu,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+shift,16384,lfu,32,direct,工单 R00300 变更后已生效的生产超时是多少秒？,True
+shift,16384,lfu,39,change,工单 R00350 生产超时变更后减去初始值是多少秒？,False
+shift,16384,lfu,39,compare,工单 R00350 和 R00351 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,lfu,39,plan,工单 R00027 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,lfu,39,cause,工单 R00398 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,lfu,39,conflict,工单 R00027 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,lfu,39,missing,工单 R00350 的回滚审批人姓名是什么？,True
+shift,16384,lfu,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,16384,lfu,39,direct,工单 R00351 变更后已生效的生产超时是多少秒？,True
+shift,16384,rebuild,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+shift,16384,rebuild,0,compare,工单 R00000 和 R00004 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,rebuild,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,rebuild,0,cause,工单 R00008 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,rebuild,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+shift,16384,rebuild,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+shift,16384,rebuild,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+shift,16384,rebuild,0,direct,工单 R00004 变更后已生效的生产超时是多少秒？,True
+shift,16384,rebuild,9,change,工单 R00054 生产超时变更后减去初始值是多少秒？,False
+shift,16384,rebuild,9,compare,工单 R00054 和 R00055 变更后生产超时相差多少秒？取绝对值。,False
+shift,16384,rebuild,9,plan,工单 R00067 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,rebuild,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,rebuild,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,rebuild,9,missing,工单 R00054 的回滚审批人姓名是什么？,True
+shift,16384,rebuild,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,16384,rebuild,9,direct,工单 R00055 变更后已生效的生产超时是多少秒？,True
+shift,16384,rebuild,16,change,工单 R00151 生产超时变更后减去初始值是多少秒？,True
+shift,16384,rebuild,16,compare,工单 R00151 和 R00152 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,rebuild,16,plan,工单 R00136 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,rebuild,16,cause,工单 R00166 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,rebuild,16,conflict,工单 R00132 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,rebuild,16,missing,工单 R00151 的回滚审批人姓名是什么？,True
+shift,16384,rebuild,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+shift,16384,rebuild,16,direct,工单 R00152 变更后已生效的生产超时是多少秒？,True
+shift,16384,rebuild,25,change,工单 R00251 生产超时变更后减去初始值是多少秒？,True
+shift,16384,rebuild,25,compare,工单 R00251 和 R00250 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,rebuild,25,plan,工单 R00124 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,rebuild,25,cause,工单 R00259 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,rebuild,25,conflict,工单 R00127 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,rebuild,25,missing,工单 R00251 的回滚审批人姓名是什么？,True
+shift,16384,rebuild,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+shift,16384,rebuild,25,direct,工单 R00250 变更后已生效的生产超时是多少秒？,True
+shift,16384,rebuild,32,change,工单 R00304 生产超时变更后减去初始值是多少秒？,False
+shift,16384,rebuild,32,compare,工单 R00304 和 R00300 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,rebuild,32,plan,工单 R00058 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,rebuild,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,rebuild,32,conflict,工单 R00052 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+shift,16384,rebuild,32,missing,工单 R00304 的回滚审批人姓名是什么？,True
+shift,16384,rebuild,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+shift,16384,rebuild,32,direct,工单 R00300 变更后已生效的生产超时是多少秒？,True
+shift,16384,rebuild,39,change,工单 R00350 生产超时变更后减去初始值是多少秒？,False
+shift,16384,rebuild,39,compare,工单 R00350 和 R00351 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,rebuild,39,plan,工单 R00027 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,rebuild,39,cause,工单 R00398 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,rebuild,39,conflict,工单 R00027 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,rebuild,39,missing,工单 R00350 的回滚审批人姓名是什么？,True
+shift,16384,rebuild,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,16384,rebuild,39,direct,工单 R00351 变更后已生效的生产超时是多少秒？,True
+shift,16384,recent,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+shift,16384,recent,0,compare,工单 R00000 和 R00004 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,recent,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,recent,0,cause,工单 R00008 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,recent,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+shift,16384,recent,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+shift,16384,recent,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+shift,16384,recent,0,direct,工单 R00004 变更后已生效的生产超时是多少秒？,True
+shift,16384,recent,9,change,工单 R00054 生产超时变更后减去初始值是多少秒？,False
+shift,16384,recent,9,compare,工单 R00054 和 R00055 变更后生产超时相差多少秒？取绝对值。,False
+shift,16384,recent,9,plan,工单 R00067 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,recent,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,recent,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,recent,9,missing,工单 R00054 的回滚审批人姓名是什么？,True
+shift,16384,recent,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,16384,recent,9,direct,工单 R00055 变更后已生效的生产超时是多少秒？,True
+shift,16384,recent,16,change,工单 R00151 生产超时变更后减去初始值是多少秒？,True
+shift,16384,recent,16,compare,工单 R00151 和 R00152 变更后生产超时相差多少秒？取绝对值。,False
+shift,16384,recent,16,plan,工单 R00136 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,recent,16,cause,工单 R00166 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,recent,16,conflict,工单 R00132 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,recent,16,missing,工单 R00151 的回滚审批人姓名是什么？,True
+shift,16384,recent,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,False
+shift,16384,recent,16,direct,工单 R00152 变更后已生效的生产超时是多少秒？,True
+shift,16384,recent,25,change,工单 R00251 生产超时变更后减去初始值是多少秒？,True
+shift,16384,recent,25,compare,工单 R00251 和 R00250 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,recent,25,plan,工单 R00124 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+shift,16384,recent,25,cause,工单 R00259 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,recent,25,conflict,工单 R00127 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,recent,25,missing,工单 R00251 的回滚审批人姓名是什么？,True
+shift,16384,recent,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,False
+shift,16384,recent,25,direct,工单 R00250 变更后已生效的生产超时是多少秒？,True
+shift,16384,recent,32,change,工单 R00304 生产超时变更后减去初始值是多少秒？,False
+shift,16384,recent,32,compare,工单 R00304 和 R00300 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,recent,32,plan,工单 R00058 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+shift,16384,recent,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,recent,32,conflict,工单 R00052 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,recent,32,missing,工单 R00304 的回滚审批人姓名是什么？,True
+shift,16384,recent,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,False
+shift,16384,recent,32,direct,工单 R00300 变更后已生效的生产超时是多少秒？,True
+shift,16384,recent,39,change,工单 R00350 生产超时变更后减去初始值是多少秒？,False
+shift,16384,recent,39,compare,工单 R00350 和 R00351 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,recent,39,plan,工单 R00027 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+shift,16384,recent,39,cause,工单 R00398 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,recent,39,conflict,工单 R00027 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,recent,39,missing,工单 R00350 的回滚审批人姓名是什么？,True
+shift,16384,recent,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,False
+shift,16384,recent,39,direct,工单 R00351 变更后已生效的生产超时是多少秒？,True
+shift,16384,original_bm25,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+shift,16384,original_bm25,0,compare,工单 R00000 和 R00004 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,original_bm25,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,original_bm25,0,cause,工单 R00008 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,original_bm25,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+shift,16384,original_bm25,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+shift,16384,original_bm25,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+shift,16384,original_bm25,0,direct,工单 R00004 变更后已生效的生产超时是多少秒？,True
+shift,16384,original_bm25,9,change,工单 R00054 生产超时变更后减去初始值是多少秒？,False
+shift,16384,original_bm25,9,compare,工单 R00054 和 R00055 变更后生产超时相差多少秒？取绝对值。,False
+shift,16384,original_bm25,9,plan,工单 R00067 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,original_bm25,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,original_bm25,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,original_bm25,9,missing,工单 R00054 的回滚审批人姓名是什么？,True
+shift,16384,original_bm25,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,16384,original_bm25,9,direct,工单 R00055 变更后已生效的生产超时是多少秒？,True
+shift,16384,original_bm25,16,change,工单 R00151 生产超时变更后减去初始值是多少秒？,True
+shift,16384,original_bm25,16,compare,工单 R00151 和 R00152 变更后生产超时相差多少秒？取绝对值。,False
+shift,16384,original_bm25,16,plan,工单 R00136 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,original_bm25,16,cause,工单 R00166 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,original_bm25,16,conflict,工单 R00132 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,original_bm25,16,missing,工单 R00151 的回滚审批人姓名是什么？,True
+shift,16384,original_bm25,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+shift,16384,original_bm25,16,direct,工单 R00152 变更后已生效的生产超时是多少秒？,True
+shift,16384,original_bm25,25,change,工单 R00251 生产超时变更后减去初始值是多少秒？,True
+shift,16384,original_bm25,25,compare,工单 R00251 和 R00250 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,original_bm25,25,plan,工单 R00124 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,original_bm25,25,cause,工单 R00259 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,original_bm25,25,conflict,工单 R00127 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,original_bm25,25,missing,工单 R00251 的回滚审批人姓名是什么？,True
+shift,16384,original_bm25,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+shift,16384,original_bm25,25,direct,工单 R00250 变更后已生效的生产超时是多少秒？,True
+shift,16384,original_bm25,32,change,工单 R00304 生产超时变更后减去初始值是多少秒？,False
+shift,16384,original_bm25,32,compare,工单 R00304 和 R00300 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,original_bm25,32,plan,工单 R00058 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,original_bm25,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,original_bm25,32,conflict,工单 R00052 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,original_bm25,32,missing,工单 R00304 的回滚审批人姓名是什么？,True
+shift,16384,original_bm25,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+shift,16384,original_bm25,32,direct,工单 R00300 变更后已生效的生产超时是多少秒？,True
+shift,16384,original_bm25,39,change,工单 R00350 生产超时变更后减去初始值是多少秒？,False
+shift,16384,original_bm25,39,compare,工单 R00350 和 R00351 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,original_bm25,39,plan,工单 R00027 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,original_bm25,39,cause,工单 R00398 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,original_bm25,39,conflict,工单 R00027 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,original_bm25,39,missing,工单 R00350 的回滚审批人姓名是什么？,True
+shift,16384,original_bm25,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,16384,original_bm25,39,direct,工单 R00351 变更后已生效的生产超时是多少秒？,True
+shift,16384,hybrid,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+shift,16384,hybrid,0,compare,工单 R00000 和 R00004 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,hybrid,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,hybrid,0,cause,工单 R00008 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,hybrid,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+shift,16384,hybrid,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+shift,16384,hybrid,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+shift,16384,hybrid,0,direct,工单 R00004 变更后已生效的生产超时是多少秒？,True
+shift,16384,hybrid,9,change,工单 R00054 生产超时变更后减去初始值是多少秒？,False
+shift,16384,hybrid,9,compare,工单 R00054 和 R00055 变更后生产超时相差多少秒？取绝对值。,False
+shift,16384,hybrid,9,plan,工单 R00067 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,hybrid,9,cause,工单 R00093 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,hybrid,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,hybrid,9,missing,工单 R00054 的回滚审批人姓名是什么？,True
+shift,16384,hybrid,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,16384,hybrid,9,direct,工单 R00055 变更后已生效的生产超时是多少秒？,True
+shift,16384,hybrid,16,change,工单 R00151 生产超时变更后减去初始值是多少秒？,True
+shift,16384,hybrid,16,compare,工单 R00151 和 R00152 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,hybrid,16,plan,工单 R00136 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,hybrid,16,cause,工单 R00166 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,hybrid,16,conflict,工单 R00132 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,hybrid,16,missing,工单 R00151 的回滚审批人姓名是什么？,True
+shift,16384,hybrid,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+shift,16384,hybrid,16,direct,工单 R00152 变更后已生效的生产超时是多少秒？,True
+shift,16384,hybrid,25,change,工单 R00251 生产超时变更后减去初始值是多少秒？,True
+shift,16384,hybrid,25,compare,工单 R00251 和 R00250 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,hybrid,25,plan,工单 R00124 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,hybrid,25,cause,工单 R00259 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,hybrid,25,conflict,工单 R00127 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,hybrid,25,missing,工单 R00251 的回滚审批人姓名是什么？,True
+shift,16384,hybrid,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+shift,16384,hybrid,25,direct,工单 R00250 变更后已生效的生产超时是多少秒？,True
+shift,16384,hybrid,32,change,工单 R00304 生产超时变更后减去初始值是多少秒？,False
+shift,16384,hybrid,32,compare,工单 R00304 和 R00300 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,hybrid,32,plan,工单 R00058 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,hybrid,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,hybrid,32,conflict,工单 R00052 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,hybrid,32,missing,工单 R00304 的回滚审批人姓名是什么？,True
+shift,16384,hybrid,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+shift,16384,hybrid,32,direct,工单 R00300 变更后已生效的生产超时是多少秒？,True
+shift,16384,hybrid,39,change,工单 R00350 生产超时变更后减去初始值是多少秒？,False
+shift,16384,hybrid,39,compare,工单 R00350 和 R00351 变更后生产超时相差多少秒？取绝对值。,True
+shift,16384,hybrid,39,plan,工单 R00027 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+shift,16384,hybrid,39,cause,工单 R00398 生产超时变更的原因是什么？用原文四个汉字。,True
+shift,16384,hybrid,39,conflict,工单 R00027 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+shift,16384,hybrid,39,missing,工单 R00350 的回滚审批人姓名是什么？,True
+shift,16384,hybrid,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+shift,16384,hybrid,39,direct,工单 R00351 变更后已生效的生产超时是多少秒？,True
+scan,4096,lru,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+scan,4096,lru,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,lru,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,lru,0,cause,工单 R00009 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,lru,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+scan,4096,lru,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+scan,4096,lru,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+scan,4096,lru,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+scan,4096,lru,9,change,工单 R00024 生产超时变更后减去初始值是多少秒？,False
+scan,4096,lru,9,compare,工单 R00024 和 R00025 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,lru,9,plan,工单 R00066 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,lru,9,cause,工单 R00099 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,lru,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,lru,9,missing,工单 R00024 的回滚审批人姓名是什么？,True
+scan,4096,lru,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,4096,lru,9,direct,工单 R00025 变更后已生效的生产超时是多少秒？,True
+scan,4096,lru,16,change,工单 R00046 生产超时变更后减去初始值是多少秒？,True
+scan,4096,lru,16,compare,工单 R00046 和 R00047 变更后生产超时相差多少秒？取绝对值。,False
+scan,4096,lru,16,plan,工单 R00146 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,lru,16,cause,工单 R00165 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,lru,16,conflict,工单 R00142 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,lru,16,missing,工单 R00046 的回滚审批人姓名是什么？,True
+scan,4096,lru,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+scan,4096,lru,16,direct,工单 R00047 变更后已生效的生产超时是多少秒？,True
+scan,4096,lru,25,change,工单 R00070 生产超时变更后减去初始值是多少秒？,True
+scan,4096,lru,25,compare,工单 R00070 和 R00071 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,lru,25,plan,工单 R00091 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,lru,25,cause,工单 R00253 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,lru,25,conflict,工单 R00097 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,lru,25,missing,工单 R00070 的回滚审批人姓名是什么？,True
+scan,4096,lru,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+scan,4096,lru,25,direct,工单 R00071 变更后已生效的生产超时是多少秒？,True
+scan,4096,lru,32,change,工单 R00092 生产超时变更后减去初始值是多少秒？,False
+scan,4096,lru,32,compare,工单 R00092 和 R00093 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,lru,32,plan,工单 R00177 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,lru,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,lru,32,conflict,工单 R00172 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,lru,32,missing,工单 R00092 的回滚审批人姓名是什么？,True
+scan,4096,lru,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+scan,4096,lru,32,direct,工单 R00093 变更后已生效的生产超时是多少秒？,True
+scan,4096,lru,39,change,工单 R00114 生产超时变更后减去初始值是多少秒？,True
+scan,4096,lru,39,compare,工单 R00114 和 R00115 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,lru,39,plan,工单 R00330 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,lru,39,cause,工单 R00399 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,lru,39,conflict,工单 R00337 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,lru,39,missing,工单 R00114 的回滚审批人姓名是什么？,True
+scan,4096,lru,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,4096,lru,39,direct,工单 R00115 变更后已生效的生产超时是多少秒？,True
+scan,4096,lfu,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+scan,4096,lfu,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,lfu,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,lfu,0,cause,工单 R00009 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,lfu,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+scan,4096,lfu,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+scan,4096,lfu,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+scan,4096,lfu,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+scan,4096,lfu,9,change,工单 R00024 生产超时变更后减去初始值是多少秒？,False
+scan,4096,lfu,9,compare,工单 R00024 和 R00025 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,lfu,9,plan,工单 R00066 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,lfu,9,cause,工单 R00099 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,lfu,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,lfu,9,missing,工单 R00024 的回滚审批人姓名是什么？,True
+scan,4096,lfu,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,4096,lfu,9,direct,工单 R00025 变更后已生效的生产超时是多少秒？,True
+scan,4096,lfu,16,change,工单 R00046 生产超时变更后减去初始值是多少秒？,True
+scan,4096,lfu,16,compare,工单 R00046 和 R00047 变更后生产超时相差多少秒？取绝对值。,False
+scan,4096,lfu,16,plan,工单 R00146 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,lfu,16,cause,工单 R00165 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,lfu,16,conflict,工单 R00142 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,lfu,16,missing,工单 R00046 的回滚审批人姓名是什么？,True
+scan,4096,lfu,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,False
+scan,4096,lfu,16,direct,工单 R00047 变更后已生效的生产超时是多少秒？,True
+scan,4096,lfu,25,change,工单 R00070 生产超时变更后减去初始值是多少秒？,True
+scan,4096,lfu,25,compare,工单 R00070 和 R00071 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,lfu,25,plan,工单 R00091 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,lfu,25,cause,工单 R00253 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,lfu,25,conflict,工单 R00097 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,lfu,25,missing,工单 R00070 的回滚审批人姓名是什么？,True
+scan,4096,lfu,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+scan,4096,lfu,25,direct,工单 R00071 变更后已生效的生产超时是多少秒？,True
+scan,4096,lfu,32,change,工单 R00092 生产超时变更后减去初始值是多少秒？,False
+scan,4096,lfu,32,compare,工单 R00092 和 R00093 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,lfu,32,plan,工单 R00177 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,lfu,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,lfu,32,conflict,工单 R00172 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,lfu,32,missing,工单 R00092 的回滚审批人姓名是什么？,True
+scan,4096,lfu,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+scan,4096,lfu,32,direct,工单 R00093 变更后已生效的生产超时是多少秒？,True
+scan,4096,lfu,39,change,工单 R00114 生产超时变更后减去初始值是多少秒？,True
+scan,4096,lfu,39,compare,工单 R00114 和 R00115 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,lfu,39,plan,工单 R00330 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,lfu,39,cause,工单 R00399 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,lfu,39,conflict,工单 R00337 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,lfu,39,missing,工单 R00114 的回滚审批人姓名是什么？,True
+scan,4096,lfu,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,4096,lfu,39,direct,工单 R00115 变更后已生效的生产超时是多少秒？,True
+scan,4096,rebuild,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+scan,4096,rebuild,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,rebuild,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,rebuild,0,cause,工单 R00009 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,rebuild,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+scan,4096,rebuild,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+scan,4096,rebuild,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+scan,4096,rebuild,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+scan,4096,rebuild,9,change,工单 R00024 生产超时变更后减去初始值是多少秒？,False
+scan,4096,rebuild,9,compare,工单 R00024 和 R00025 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,rebuild,9,plan,工单 R00066 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,rebuild,9,cause,工单 R00099 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,rebuild,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,rebuild,9,missing,工单 R00024 的回滚审批人姓名是什么？,True
+scan,4096,rebuild,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,4096,rebuild,9,direct,工单 R00025 变更后已生效的生产超时是多少秒？,True
+scan,4096,rebuild,16,change,工单 R00046 生产超时变更后减去初始值是多少秒？,True
+scan,4096,rebuild,16,compare,工单 R00046 和 R00047 变更后生产超时相差多少秒？取绝对值。,False
+scan,4096,rebuild,16,plan,工单 R00146 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,rebuild,16,cause,工单 R00165 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,rebuild,16,conflict,工单 R00142 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,rebuild,16,missing,工单 R00046 的回滚审批人姓名是什么？,True
+scan,4096,rebuild,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+scan,4096,rebuild,16,direct,工单 R00047 变更后已生效的生产超时是多少秒？,True
+scan,4096,rebuild,25,change,工单 R00070 生产超时变更后减去初始值是多少秒？,True
+scan,4096,rebuild,25,compare,工单 R00070 和 R00071 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,rebuild,25,plan,工单 R00091 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,rebuild,25,cause,工单 R00253 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,rebuild,25,conflict,工单 R00097 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,rebuild,25,missing,工单 R00070 的回滚审批人姓名是什么？,True
+scan,4096,rebuild,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+scan,4096,rebuild,25,direct,工单 R00071 变更后已生效的生产超时是多少秒？,True
+scan,4096,rebuild,32,change,工单 R00092 生产超时变更后减去初始值是多少秒？,False
+scan,4096,rebuild,32,compare,工单 R00092 和 R00093 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,rebuild,32,plan,工单 R00177 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,rebuild,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,rebuild,32,conflict,工单 R00172 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,rebuild,32,missing,工单 R00092 的回滚审批人姓名是什么？,True
+scan,4096,rebuild,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+scan,4096,rebuild,32,direct,工单 R00093 变更后已生效的生产超时是多少秒？,True
+scan,4096,rebuild,39,change,工单 R00114 生产超时变更后减去初始值是多少秒？,True
+scan,4096,rebuild,39,compare,工单 R00114 和 R00115 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,rebuild,39,plan,工单 R00330 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,rebuild,39,cause,工单 R00399 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,rebuild,39,conflict,工单 R00337 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,rebuild,39,missing,工单 R00114 的回滚审批人姓名是什么？,True
+scan,4096,rebuild,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,4096,rebuild,39,direct,工单 R00115 变更后已生效的生产超时是多少秒？,True
+scan,4096,recent,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+scan,4096,recent,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,recent,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,recent,0,cause,工单 R00009 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,recent,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+scan,4096,recent,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+scan,4096,recent,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+scan,4096,recent,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+scan,4096,recent,9,change,工单 R00024 生产超时变更后减去初始值是多少秒？,False
+scan,4096,recent,9,compare,工单 R00024 和 R00025 变更后生产超时相差多少秒？取绝对值。,False
+scan,4096,recent,9,plan,工单 R00066 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+scan,4096,recent,9,cause,工单 R00099 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,recent,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,recent,9,missing,工单 R00024 的回滚审批人姓名是什么？,True
+scan,4096,recent,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,False
+scan,4096,recent,9,direct,工单 R00025 变更后已生效的生产超时是多少秒？,False
+scan,4096,recent,16,change,工单 R00046 生产超时变更后减去初始值是多少秒？,False
+scan,4096,recent,16,compare,工单 R00046 和 R00047 变更后生产超时相差多少秒？取绝对值。,False
+scan,4096,recent,16,plan,工单 R00146 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,recent,16,cause,工单 R00165 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,recent,16,conflict,工单 R00142 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,recent,16,missing,工单 R00046 的回滚审批人姓名是什么？,True
+scan,4096,recent,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,False
+scan,4096,recent,16,direct,工单 R00047 变更后已生效的生产超时是多少秒？,False
+scan,4096,recent,25,change,工单 R00070 生产超时变更后减去初始值是多少秒？,False
+scan,4096,recent,25,compare,工单 R00070 和 R00071 变更后生产超时相差多少秒？取绝对值。,False
+scan,4096,recent,25,plan,工单 R00091 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+scan,4096,recent,25,cause,工单 R00253 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,recent,25,conflict,工单 R00097 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,recent,25,missing,工单 R00070 的回滚审批人姓名是什么？,True
+scan,4096,recent,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,False
+scan,4096,recent,25,direct,工单 R00071 变更后已生效的生产超时是多少秒？,False
+scan,4096,recent,32,change,工单 R00092 生产超时变更后减去初始值是多少秒？,False
+scan,4096,recent,32,compare,工单 R00092 和 R00093 变更后生产超时相差多少秒？取绝对值。,False
+scan,4096,recent,32,plan,工单 R00177 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+scan,4096,recent,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,recent,32,conflict,工单 R00172 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,recent,32,missing,工单 R00092 的回滚审批人姓名是什么？,True
+scan,4096,recent,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,False
+scan,4096,recent,32,direct,工单 R00093 变更后已生效的生产超时是多少秒？,False
+scan,4096,recent,39,change,工单 R00114 生产超时变更后减去初始值是多少秒？,False
+scan,4096,recent,39,compare,工单 R00114 和 R00115 变更后生产超时相差多少秒？取绝对值。,False
+scan,4096,recent,39,plan,工单 R00330 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+scan,4096,recent,39,cause,工单 R00399 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,recent,39,conflict,工单 R00337 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,recent,39,missing,工单 R00114 的回滚审批人姓名是什么？,True
+scan,4096,recent,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,False
+scan,4096,recent,39,direct,工单 R00115 变更后已生效的生产超时是多少秒？,False
+scan,4096,original_bm25,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+scan,4096,original_bm25,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,original_bm25,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,original_bm25,0,cause,工单 R00009 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,original_bm25,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+scan,4096,original_bm25,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+scan,4096,original_bm25,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+scan,4096,original_bm25,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+scan,4096,original_bm25,9,change,工单 R00024 生产超时变更后减去初始值是多少秒？,False
+scan,4096,original_bm25,9,compare,工单 R00024 和 R00025 变更后生产超时相差多少秒？取绝对值。,False
+scan,4096,original_bm25,9,plan,工单 R00066 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,original_bm25,9,cause,工单 R00099 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,original_bm25,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,original_bm25,9,missing,工单 R00024 的回滚审批人姓名是什么？,True
+scan,4096,original_bm25,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,4096,original_bm25,9,direct,工单 R00025 变更后已生效的生产超时是多少秒？,True
+scan,4096,original_bm25,16,change,工单 R00046 生产超时变更后减去初始值是多少秒？,True
+scan,4096,original_bm25,16,compare,工单 R00046 和 R00047 变更后生产超时相差多少秒？取绝对值。,False
+scan,4096,original_bm25,16,plan,工单 R00146 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,original_bm25,16,cause,工单 R00165 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,original_bm25,16,conflict,工单 R00142 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,original_bm25,16,missing,工单 R00046 的回滚审批人姓名是什么？,True
+scan,4096,original_bm25,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+scan,4096,original_bm25,16,direct,工单 R00047 变更后已生效的生产超时是多少秒？,True
+scan,4096,original_bm25,25,change,工单 R00070 生产超时变更后减去初始值是多少秒？,True
+scan,4096,original_bm25,25,compare,工单 R00070 和 R00071 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,original_bm25,25,plan,工单 R00091 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,original_bm25,25,cause,工单 R00253 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,original_bm25,25,conflict,工单 R00097 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,original_bm25,25,missing,工单 R00070 的回滚审批人姓名是什么？,True
+scan,4096,original_bm25,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+scan,4096,original_bm25,25,direct,工单 R00071 变更后已生效的生产超时是多少秒？,True
+scan,4096,original_bm25,32,change,工单 R00092 生产超时变更后减去初始值是多少秒？,False
+scan,4096,original_bm25,32,compare,工单 R00092 和 R00093 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,original_bm25,32,plan,工单 R00177 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,original_bm25,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,original_bm25,32,conflict,工单 R00172 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,original_bm25,32,missing,工单 R00092 的回滚审批人姓名是什么？,True
+scan,4096,original_bm25,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+scan,4096,original_bm25,32,direct,工单 R00093 变更后已生效的生产超时是多少秒？,True
+scan,4096,original_bm25,39,change,工单 R00114 生产超时变更后减去初始值是多少秒？,True
+scan,4096,original_bm25,39,compare,工单 R00114 和 R00115 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,original_bm25,39,plan,工单 R00330 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,original_bm25,39,cause,工单 R00399 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,original_bm25,39,conflict,工单 R00337 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,original_bm25,39,missing,工单 R00114 的回滚审批人姓名是什么？,True
+scan,4096,original_bm25,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,4096,original_bm25,39,direct,工单 R00115 变更后已生效的生产超时是多少秒？,True
+scan,4096,hybrid,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+scan,4096,hybrid,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,hybrid,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,hybrid,0,cause,工单 R00009 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,hybrid,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+scan,4096,hybrid,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+scan,4096,hybrid,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+scan,4096,hybrid,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+scan,4096,hybrid,9,change,工单 R00024 生产超时变更后减去初始值是多少秒？,False
+scan,4096,hybrid,9,compare,工单 R00024 和 R00025 变更后生产超时相差多少秒？取绝对值。,False
+scan,4096,hybrid,9,plan,工单 R00066 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,hybrid,9,cause,工单 R00099 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,hybrid,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,hybrid,9,missing,工单 R00024 的回滚审批人姓名是什么？,True
+scan,4096,hybrid,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,4096,hybrid,9,direct,工单 R00025 变更后已生效的生产超时是多少秒？,True
+scan,4096,hybrid,16,change,工单 R00046 生产超时变更后减去初始值是多少秒？,True
+scan,4096,hybrid,16,compare,工单 R00046 和 R00047 变更后生产超时相差多少秒？取绝对值。,False
+scan,4096,hybrid,16,plan,工单 R00146 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,hybrid,16,cause,工单 R00165 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,hybrid,16,conflict,工单 R00142 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,hybrid,16,missing,工单 R00046 的回滚审批人姓名是什么？,True
+scan,4096,hybrid,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+scan,4096,hybrid,16,direct,工单 R00047 变更后已生效的生产超时是多少秒？,True
+scan,4096,hybrid,25,change,工单 R00070 生产超时变更后减去初始值是多少秒？,True
+scan,4096,hybrid,25,compare,工单 R00070 和 R00071 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,hybrid,25,plan,工单 R00091 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,hybrid,25,cause,工单 R00253 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,hybrid,25,conflict,工单 R00097 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,hybrid,25,missing,工单 R00070 的回滚审批人姓名是什么？,True
+scan,4096,hybrid,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+scan,4096,hybrid,25,direct,工单 R00071 变更后已生效的生产超时是多少秒？,True
+scan,4096,hybrid,32,change,工单 R00092 生产超时变更后减去初始值是多少秒？,False
+scan,4096,hybrid,32,compare,工单 R00092 和 R00093 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,hybrid,32,plan,工单 R00177 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,hybrid,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,hybrid,32,conflict,工单 R00172 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,hybrid,32,missing,工单 R00092 的回滚审批人姓名是什么？,True
+scan,4096,hybrid,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+scan,4096,hybrid,32,direct,工单 R00093 变更后已生效的生产超时是多少秒？,True
+scan,4096,hybrid,39,change,工单 R00114 生产超时变更后减去初始值是多少秒？,True
+scan,4096,hybrid,39,compare,工单 R00114 和 R00115 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,hybrid,39,plan,工单 R00330 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,hybrid,39,cause,工单 R00399 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,hybrid,39,conflict,工单 R00337 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,hybrid,39,missing,工单 R00114 的回滚审批人姓名是什么？,True
+scan,4096,hybrid,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,4096,hybrid,39,direct,工单 R00115 变更后已生效的生产超时是多少秒？,True
+scan,4096,adaptive,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+scan,4096,adaptive,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,adaptive,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,adaptive,0,cause,工单 R00009 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,adaptive,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+scan,4096,adaptive,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+scan,4096,adaptive,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+scan,4096,adaptive,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+scan,4096,adaptive,9,change,工单 R00024 生产超时变更后减去初始值是多少秒？,False
+scan,4096,adaptive,9,compare,工单 R00024 和 R00025 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,adaptive,9,plan,工单 R00066 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,adaptive,9,cause,工单 R00099 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,adaptive,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,adaptive,9,missing,工单 R00024 的回滚审批人姓名是什么？,True
+scan,4096,adaptive,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,4096,adaptive,9,direct,工单 R00025 变更后已生效的生产超时是多少秒？,True
+scan,4096,adaptive,16,change,工单 R00046 生产超时变更后减去初始值是多少秒？,True
+scan,4096,adaptive,16,compare,工单 R00046 和 R00047 变更后生产超时相差多少秒？取绝对值。,False
+scan,4096,adaptive,16,plan,工单 R00146 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,adaptive,16,cause,工单 R00165 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,adaptive,16,conflict,工单 R00142 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,adaptive,16,missing,工单 R00046 的回滚审批人姓名是什么？,True
+scan,4096,adaptive,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+scan,4096,adaptive,16,direct,工单 R00047 变更后已生效的生产超时是多少秒？,True
+scan,4096,adaptive,25,change,工单 R00070 生产超时变更后减去初始值是多少秒？,True
+scan,4096,adaptive,25,compare,工单 R00070 和 R00071 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,adaptive,25,plan,工单 R00091 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,adaptive,25,cause,工单 R00253 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,adaptive,25,conflict,工单 R00097 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,adaptive,25,missing,工单 R00070 的回滚审批人姓名是什么？,True
+scan,4096,adaptive,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+scan,4096,adaptive,25,direct,工单 R00071 变更后已生效的生产超时是多少秒？,True
+scan,4096,adaptive,32,change,工单 R00092 生产超时变更后减去初始值是多少秒？,False
+scan,4096,adaptive,32,compare,工单 R00092 和 R00093 变更后生产超时相差多少秒？取绝对值。,False
+scan,4096,adaptive,32,plan,工单 R00177 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,adaptive,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,adaptive,32,conflict,工单 R00172 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,adaptive,32,missing,工单 R00092 的回滚审批人姓名是什么？,True
+scan,4096,adaptive,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+scan,4096,adaptive,32,direct,工单 R00093 变更后已生效的生产超时是多少秒？,True
+scan,4096,adaptive,39,change,工单 R00114 生产超时变更后减去初始值是多少秒？,True
+scan,4096,adaptive,39,compare,工单 R00114 和 R00115 变更后生产超时相差多少秒？取绝对值。,True
+scan,4096,adaptive,39,plan,工单 R00330 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,4096,adaptive,39,cause,工单 R00399 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,4096,adaptive,39,conflict,工单 R00337 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,4096,adaptive,39,missing,工单 R00114 的回滚审批人姓名是什么？,True
+scan,4096,adaptive,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,4096,adaptive,39,direct,工单 R00115 变更后已生效的生产超时是多少秒？,True
+scan,16384,lfu,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+scan,16384,lfu,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,lfu,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,lfu,0,cause,工单 R00009 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,lfu,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+scan,16384,lfu,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+scan,16384,lfu,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+scan,16384,lfu,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+scan,16384,lfu,9,change,工单 R00024 生产超时变更后减去初始值是多少秒？,False
+scan,16384,lfu,9,compare,工单 R00024 和 R00025 变更后生产超时相差多少秒？取绝对值。,False
+scan,16384,lfu,9,plan,工单 R00066 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,lfu,9,cause,工单 R00099 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,lfu,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,lfu,9,missing,工单 R00024 的回滚审批人姓名是什么？,True
+scan,16384,lfu,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,16384,lfu,9,direct,工单 R00025 变更后已生效的生产超时是多少秒？,True
+scan,16384,lfu,16,change,工单 R00046 生产超时变更后减去初始值是多少秒？,True
+scan,16384,lfu,16,compare,工单 R00046 和 R00047 变更后生产超时相差多少秒？取绝对值。,False
+scan,16384,lfu,16,plan,工单 R00146 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,lfu,16,cause,工单 R00165 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,lfu,16,conflict,工单 R00142 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,lfu,16,missing,工单 R00046 的回滚审批人姓名是什么？,True
+scan,16384,lfu,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+scan,16384,lfu,16,direct,工单 R00047 变更后已生效的生产超时是多少秒？,True
+scan,16384,lfu,25,change,工单 R00070 生产超时变更后减去初始值是多少秒？,False
+scan,16384,lfu,25,compare,工单 R00070 和 R00071 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,lfu,25,plan,工单 R00091 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,lfu,25,cause,工单 R00253 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,lfu,25,conflict,工单 R00097 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,lfu,25,missing,工单 R00070 的回滚审批人姓名是什么？,True
+scan,16384,lfu,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+scan,16384,lfu,25,direct,工单 R00071 变更后已生效的生产超时是多少秒？,True
+scan,16384,lfu,32,change,工单 R00092 生产超时变更后减去初始值是多少秒？,False
+scan,16384,lfu,32,compare,工单 R00092 和 R00093 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,lfu,32,plan,工单 R00177 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,lfu,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,lfu,32,conflict,工单 R00172 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,lfu,32,missing,工单 R00092 的回滚审批人姓名是什么？,True
+scan,16384,lfu,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+scan,16384,lfu,32,direct,工单 R00093 变更后已生效的生产超时是多少秒？,True
+scan,16384,lfu,39,change,工单 R00114 生产超时变更后减去初始值是多少秒？,True
+scan,16384,lfu,39,compare,工单 R00114 和 R00115 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,lfu,39,plan,工单 R00330 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,lfu,39,cause,工单 R00399 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,lfu,39,conflict,工单 R00337 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,lfu,39,missing,工单 R00114 的回滚审批人姓名是什么？,True
+scan,16384,lfu,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,16384,lfu,39,direct,工单 R00115 变更后已生效的生产超时是多少秒？,True
+scan,16384,rebuild,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+scan,16384,rebuild,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,rebuild,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,rebuild,0,cause,工单 R00009 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,rebuild,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+scan,16384,rebuild,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+scan,16384,rebuild,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+scan,16384,rebuild,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+scan,16384,rebuild,9,change,工单 R00024 生产超时变更后减去初始值是多少秒？,False
+scan,16384,rebuild,9,compare,工单 R00024 和 R00025 变更后生产超时相差多少秒？取绝对值。,False
+scan,16384,rebuild,9,plan,工单 R00066 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,rebuild,9,cause,工单 R00099 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,rebuild,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,rebuild,9,missing,工单 R00024 的回滚审批人姓名是什么？,True
+scan,16384,rebuild,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,16384,rebuild,9,direct,工单 R00025 变更后已生效的生产超时是多少秒？,True
+scan,16384,rebuild,16,change,工单 R00046 生产超时变更后减去初始值是多少秒？,True
+scan,16384,rebuild,16,compare,工单 R00046 和 R00047 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,rebuild,16,plan,工单 R00146 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,rebuild,16,cause,工单 R00165 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,rebuild,16,conflict,工单 R00142 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,rebuild,16,missing,工单 R00046 的回滚审批人姓名是什么？,True
+scan,16384,rebuild,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,False
+scan,16384,rebuild,16,direct,工单 R00047 变更后已生效的生产超时是多少秒？,True
+scan,16384,rebuild,25,change,工单 R00070 生产超时变更后减去初始值是多少秒？,True
+scan,16384,rebuild,25,compare,工单 R00070 和 R00071 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,rebuild,25,plan,工单 R00091 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,rebuild,25,cause,工单 R00253 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,rebuild,25,conflict,工单 R00097 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,rebuild,25,missing,工单 R00070 的回滚审批人姓名是什么？,True
+scan,16384,rebuild,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+scan,16384,rebuild,25,direct,工单 R00071 变更后已生效的生产超时是多少秒？,True
+scan,16384,rebuild,32,change,工单 R00092 生产超时变更后减去初始值是多少秒？,False
+scan,16384,rebuild,32,compare,工单 R00092 和 R00093 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,rebuild,32,plan,工单 R00177 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,rebuild,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,rebuild,32,conflict,工单 R00172 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,rebuild,32,missing,工单 R00092 的回滚审批人姓名是什么？,True
+scan,16384,rebuild,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+scan,16384,rebuild,32,direct,工单 R00093 变更后已生效的生产超时是多少秒？,True
+scan,16384,rebuild,39,change,工单 R00114 生产超时变更后减去初始值是多少秒？,True
+scan,16384,rebuild,39,compare,工单 R00114 和 R00115 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,rebuild,39,plan,工单 R00330 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,rebuild,39,cause,工单 R00399 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,rebuild,39,conflict,工单 R00337 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,rebuild,39,missing,工单 R00114 的回滚审批人姓名是什么？,True
+scan,16384,rebuild,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,16384,rebuild,39,direct,工单 R00115 变更后已生效的生产超时是多少秒？,True
+scan,16384,recent,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+scan,16384,recent,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,recent,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,recent,0,cause,工单 R00009 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,recent,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+scan,16384,recent,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+scan,16384,recent,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+scan,16384,recent,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+scan,16384,recent,9,change,工单 R00024 生产超时变更后减去初始值是多少秒？,False
+scan,16384,recent,9,compare,工单 R00024 和 R00025 变更后生产超时相差多少秒？取绝对值。,False
+scan,16384,recent,9,plan,工单 R00066 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,recent,9,cause,工单 R00099 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,recent,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,recent,9,missing,工单 R00024 的回滚审批人姓名是什么？,True
+scan,16384,recent,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,16384,recent,9,direct,工单 R00025 变更后已生效的生产超时是多少秒？,True
+scan,16384,recent,16,change,工单 R00046 生产超时变更后减去初始值是多少秒？,False
+scan,16384,recent,16,compare,工单 R00046 和 R00047 变更后生产超时相差多少秒？取绝对值。,False
+scan,16384,recent,16,plan,工单 R00146 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,recent,16,cause,工单 R00165 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,recent,16,conflict,工单 R00142 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,recent,16,missing,工单 R00046 的回滚审批人姓名是什么？,True
+scan,16384,recent,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,False
+scan,16384,recent,16,direct,工单 R00047 变更后已生效的生产超时是多少秒？,True
+scan,16384,recent,25,change,工单 R00070 生产超时变更后减去初始值是多少秒？,False
+scan,16384,recent,25,compare,工单 R00070 和 R00071 变更后生产超时相差多少秒？取绝对值。,False
+scan,16384,recent,25,plan,工单 R00091 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+scan,16384,recent,25,cause,工单 R00253 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,recent,25,conflict,工单 R00097 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,recent,25,missing,工单 R00070 的回滚审批人姓名是什么？,True
+scan,16384,recent,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,False
+scan,16384,recent,25,direct,工单 R00071 变更后已生效的生产超时是多少秒？,False
+scan,16384,recent,32,change,工单 R00092 生产超时变更后减去初始值是多少秒？,False
+scan,16384,recent,32,compare,工单 R00092 和 R00093 变更后生产超时相差多少秒？取绝对值。,False
+scan,16384,recent,32,plan,工单 R00177 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,False
+scan,16384,recent,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,recent,32,conflict,工单 R00172 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,recent,32,missing,工单 R00092 的回滚审批人姓名是什么？,True
+scan,16384,recent,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,False
+scan,16384,recent,32,direct,工单 R00093 变更后已生效的生产超时是多少秒？,False
+scan,16384,recent,39,change,工单 R00114 生产超时变更后减去初始值是多少秒？,False
+scan,16384,recent,39,compare,工单 R00114 和 R00115 变更后生产超时相差多少秒？取绝对值。,False
+scan,16384,recent,39,plan,工单 R00330 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,recent,39,cause,工单 R00399 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,recent,39,conflict,工单 R00337 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,recent,39,missing,工单 R00114 的回滚审批人姓名是什么？,True
+scan,16384,recent,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,False
+scan,16384,recent,39,direct,工单 R00115 变更后已生效的生产超时是多少秒？,False
+scan,16384,original_bm25,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+scan,16384,original_bm25,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,original_bm25,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,original_bm25,0,cause,工单 R00009 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,original_bm25,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+scan,16384,original_bm25,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+scan,16384,original_bm25,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+scan,16384,original_bm25,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+scan,16384,original_bm25,9,change,工单 R00024 生产超时变更后减去初始值是多少秒？,False
+scan,16384,original_bm25,9,compare,工单 R00024 和 R00025 变更后生产超时相差多少秒？取绝对值。,False
+scan,16384,original_bm25,9,plan,工单 R00066 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,original_bm25,9,cause,工单 R00099 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,original_bm25,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,original_bm25,9,missing,工单 R00024 的回滚审批人姓名是什么？,True
+scan,16384,original_bm25,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,16384,original_bm25,9,direct,工单 R00025 变更后已生效的生产超时是多少秒？,True
+scan,16384,original_bm25,16,change,工单 R00046 生产超时变更后减去初始值是多少秒？,True
+scan,16384,original_bm25,16,compare,工单 R00046 和 R00047 变更后生产超时相差多少秒？取绝对值。,False
+scan,16384,original_bm25,16,plan,工单 R00146 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,original_bm25,16,cause,工单 R00165 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,original_bm25,16,conflict,工单 R00142 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,original_bm25,16,missing,工单 R00046 的回滚审批人姓名是什么？,True
+scan,16384,original_bm25,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+scan,16384,original_bm25,16,direct,工单 R00047 变更后已生效的生产超时是多少秒？,True
+scan,16384,original_bm25,25,change,工单 R00070 生产超时变更后减去初始值是多少秒？,True
+scan,16384,original_bm25,25,compare,工单 R00070 和 R00071 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,original_bm25,25,plan,工单 R00091 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,original_bm25,25,cause,工单 R00253 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,original_bm25,25,conflict,工单 R00097 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,original_bm25,25,missing,工单 R00070 的回滚审批人姓名是什么？,True
+scan,16384,original_bm25,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+scan,16384,original_bm25,25,direct,工单 R00071 变更后已生效的生产超时是多少秒？,True
+scan,16384,original_bm25,32,change,工单 R00092 生产超时变更后减去初始值是多少秒？,False
+scan,16384,original_bm25,32,compare,工单 R00092 和 R00093 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,original_bm25,32,plan,工单 R00177 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,original_bm25,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,original_bm25,32,conflict,工单 R00172 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,original_bm25,32,missing,工单 R00092 的回滚审批人姓名是什么？,True
+scan,16384,original_bm25,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+scan,16384,original_bm25,32,direct,工单 R00093 变更后已生效的生产超时是多少秒？,True
+scan,16384,original_bm25,39,change,工单 R00114 生产超时变更后减去初始值是多少秒？,True
+scan,16384,original_bm25,39,compare,工单 R00114 和 R00115 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,original_bm25,39,plan,工单 R00330 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,original_bm25,39,cause,工单 R00399 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,original_bm25,39,conflict,工单 R00337 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,original_bm25,39,missing,工单 R00114 的回滚审批人姓名是什么？,True
+scan,16384,original_bm25,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,16384,original_bm25,39,direct,工单 R00115 变更后已生效的生产超时是多少秒？,True
+scan,16384,hybrid,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+scan,16384,hybrid,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,hybrid,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,hybrid,0,cause,工单 R00009 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,hybrid,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+scan,16384,hybrid,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+scan,16384,hybrid,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+scan,16384,hybrid,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+scan,16384,hybrid,9,change,工单 R00024 生产超时变更后减去初始值是多少秒？,False
+scan,16384,hybrid,9,compare,工单 R00024 和 R00025 变更后生产超时相差多少秒？取绝对值。,False
+scan,16384,hybrid,9,plan,工单 R00066 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,hybrid,9,cause,工单 R00099 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,hybrid,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,hybrid,9,missing,工单 R00024 的回滚审批人姓名是什么？,True
+scan,16384,hybrid,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,16384,hybrid,9,direct,工单 R00025 变更后已生效的生产超时是多少秒？,True
+scan,16384,hybrid,16,change,工单 R00046 生产超时变更后减去初始值是多少秒？,True
+scan,16384,hybrid,16,compare,工单 R00046 和 R00047 变更后生产超时相差多少秒？取绝对值。,False
+scan,16384,hybrid,16,plan,工单 R00146 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,hybrid,16,cause,工单 R00165 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,hybrid,16,conflict,工单 R00142 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,hybrid,16,missing,工单 R00046 的回滚审批人姓名是什么？,True
+scan,16384,hybrid,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+scan,16384,hybrid,16,direct,工单 R00047 变更后已生效的生产超时是多少秒？,True
+scan,16384,hybrid,25,change,工单 R00070 生产超时变更后减去初始值是多少秒？,True
+scan,16384,hybrid,25,compare,工单 R00070 和 R00071 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,hybrid,25,plan,工单 R00091 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,hybrid,25,cause,工单 R00253 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,hybrid,25,conflict,工单 R00097 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,hybrid,25,missing,工单 R00070 的回滚审批人姓名是什么？,True
+scan,16384,hybrid,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+scan,16384,hybrid,25,direct,工单 R00071 变更后已生效的生产超时是多少秒？,True
+scan,16384,hybrid,32,change,工单 R00092 生产超时变更后减去初始值是多少秒？,False
+scan,16384,hybrid,32,compare,工单 R00092 和 R00093 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,hybrid,32,plan,工单 R00177 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,hybrid,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,hybrid,32,conflict,工单 R00172 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,hybrid,32,missing,工单 R00092 的回滚审批人姓名是什么？,True
+scan,16384,hybrid,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+scan,16384,hybrid,32,direct,工单 R00093 变更后已生效的生产超时是多少秒？,True
+scan,16384,hybrid,39,change,工单 R00114 生产超时变更后减去初始值是多少秒？,True
+scan,16384,hybrid,39,compare,工单 R00114 和 R00115 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,hybrid,39,plan,工单 R00330 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,hybrid,39,cause,工单 R00399 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,hybrid,39,conflict,工单 R00337 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,hybrid,39,missing,工单 R00114 的回滚审批人姓名是什么？,True
+scan,16384,hybrid,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,16384,hybrid,39,direct,工单 R00115 变更后已生效的生产超时是多少秒？,True
+scan,16384,adaptive,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+scan,16384,adaptive,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,adaptive,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,adaptive,0,cause,工单 R00009 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,adaptive,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+scan,16384,adaptive,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+scan,16384,adaptive,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+scan,16384,adaptive,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+scan,16384,adaptive,9,change,工单 R00024 生产超时变更后减去初始值是多少秒？,False
+scan,16384,adaptive,9,compare,工单 R00024 和 R00025 变更后生产超时相差多少秒？取绝对值。,False
+scan,16384,adaptive,9,plan,工单 R00066 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,adaptive,9,cause,工单 R00099 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,adaptive,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,adaptive,9,missing,工单 R00024 的回滚审批人姓名是什么？,True
+scan,16384,adaptive,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,16384,adaptive,9,direct,工单 R00025 变更后已生效的生产超时是多少秒？,True
+scan,16384,adaptive,16,change,工单 R00046 生产超时变更后减去初始值是多少秒？,True
+scan,16384,adaptive,16,compare,工单 R00046 和 R00047 变更后生产超时相差多少秒？取绝对值。,False
+scan,16384,adaptive,16,plan,工单 R00146 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,adaptive,16,cause,工单 R00165 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,adaptive,16,conflict,工单 R00142 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,adaptive,16,missing,工单 R00046 的回滚审批人姓名是什么？,True
+scan,16384,adaptive,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+scan,16384,adaptive,16,direct,工单 R00047 变更后已生效的生产超时是多少秒？,True
+scan,16384,adaptive,25,change,工单 R00070 生产超时变更后减去初始值是多少秒？,True
+scan,16384,adaptive,25,compare,工单 R00070 和 R00071 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,adaptive,25,plan,工单 R00091 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,adaptive,25,cause,工单 R00253 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,adaptive,25,conflict,工单 R00097 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,adaptive,25,missing,工单 R00070 的回滚审批人姓名是什么？,True
+scan,16384,adaptive,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+scan,16384,adaptive,25,direct,工单 R00071 变更后已生效的生产超时是多少秒？,True
+scan,16384,adaptive,32,change,工单 R00092 生产超时变更后减去初始值是多少秒？,False
+scan,16384,adaptive,32,compare,工单 R00092 和 R00093 变更后生产超时相差多少秒？取绝对值。,False
+scan,16384,adaptive,32,plan,工单 R00177 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,adaptive,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,adaptive,32,conflict,工单 R00172 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,adaptive,32,missing,工单 R00092 的回滚审批人姓名是什么？,True
+scan,16384,adaptive,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+scan,16384,adaptive,32,direct,工单 R00093 变更后已生效的生产超时是多少秒？,True
+scan,16384,adaptive,39,change,工单 R00114 生产超时变更后减去初始值是多少秒？,True
+scan,16384,adaptive,39,compare,工单 R00114 和 R00115 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,adaptive,39,plan,工单 R00330 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,adaptive,39,cause,工单 R00399 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,adaptive,39,conflict,工单 R00337 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,adaptive,39,missing,工单 R00114 的回滚审批人姓名是什么？,True
+scan,16384,adaptive,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,16384,adaptive,39,direct,工单 R00115 变更后已生效的生产超时是多少秒？,True
+scan,16384,lru,0,change,工单 R00000 生产超时变更后减去初始值是多少秒？,True
+scan,16384,lru,0,compare,工单 R00000 和 R00001 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,lru,0,plan,工单 R00000 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,lru,0,cause,工单 R00009 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,lru,0,conflict,工单 R00002 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+scan,16384,lru,0,missing,工单 R00000 的回滚审批人姓名是什么？,True
+scan,16384,lru,0,indirect,最早一批订单服务的初始记录中，生产超时是多少秒？,True
+scan,16384,lru,0,direct,工单 R00001 变更后已生效的生产超时是多少秒？,True
+scan,16384,lru,9,change,工单 R00024 生产超时变更后减去初始值是多少秒？,False
+scan,16384,lru,9,compare,工单 R00024 和 R00025 变更后生产超时相差多少秒？取绝对值。,False
+scan,16384,lru,9,plan,工单 R00066 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,lru,9,cause,工单 R00099 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,lru,9,conflict,工单 R00067 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,lru,9,missing,工单 R00024 的回滚审批人姓名是什么？,True
+scan,16384,lru,9,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,16384,lru,9,direct,工单 R00025 变更后已生效的生产超时是多少秒？,True
+scan,16384,lru,16,change,工单 R00046 生产超时变更后减去初始值是多少秒？,True
+scan,16384,lru,16,compare,工单 R00046 和 R00047 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,lru,16,plan,工单 R00146 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,lru,16,cause,工单 R00165 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,lru,16,conflict,工单 R00142 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,lru,16,missing,工单 R00046 的回滚审批人姓名是什么？,True
+scan,16384,lru,16,indirect,最早一批消息服务的初始记录中，生产超时是多少秒？,True
+scan,16384,lru,16,direct,工单 R00047 变更后已生效的生产超时是多少秒？,True
+scan,16384,lru,25,change,工单 R00070 生产超时变更后减去初始值是多少秒？,True
+scan,16384,lru,25,compare,工单 R00070 和 R00071 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,lru,25,plan,工单 R00091 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,lru,25,cause,工单 R00253 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,lru,25,conflict,工单 R00097 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+scan,16384,lru,25,missing,工单 R00070 的回滚审批人姓名是什么？,True
+scan,16384,lru,25,indirect,最早一批结算服务的初始记录中，生产超时是多少秒？,True
+scan,16384,lru,25,direct,工单 R00071 变更后已生效的生产超时是多少秒？,True
+scan,16384,lru,32,change,工单 R00092 生产超时变更后减去初始值是多少秒？,False
+scan,16384,lru,32,compare,工单 R00092 和 R00093 变更后生产超时相差多少秒？取绝对值。,False
+scan,16384,lru,32,plan,工单 R00177 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,lru,32,cause,工单 R00327 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,lru,32,conflict,工单 R00172 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,True
+scan,16384,lru,32,missing,工单 R00092 的回滚审批人姓名是什么？,True
+scan,16384,lru,32,indirect,最早一批物流服务的初始记录中，生产超时是多少秒？,True
+scan,16384,lru,32,direct,工单 R00093 变更后已生效的生产超时是多少秒？,True
+scan,16384,lru,39,change,工单 R00114 生产超时变更后减去初始值是多少秒？,True
+scan,16384,lru,39,compare,工单 R00114 和 R00115 变更后生产超时相差多少秒？取绝对值。,True
+scan,16384,lru,39,plan,工单 R00330 尚未执行的计划值比变更后的生产超时多多少秒？可为负。,True
+scan,16384,lru,39,cause,工单 R00399 生产超时变更的原因是什么？用原文四个汉字。,True
+scan,16384,lru,39,conflict,工单 R00337 的两条有关生产变更的记录给出的原因是否矛盾？必须见到两条记录才判断。,False
+scan,16384,lru,39,missing,工单 R00114 的回滚审批人姓名是什么？,True
+scan,16384,lru,39,indirect,最早一批审计服务的初始记录中，生产超时是多少秒？,True
+scan,16384,lru,39,direct,工单 R00115 变更后已生效的生产超时是多少秒？,True
