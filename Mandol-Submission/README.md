@@ -1,6 +1,6 @@
 # Mandol 超长记忆增强
 
-中国科学院大学 · 面向对象程序设计 · 方向 2.3 · 张高翔 2024K8009915030
+面向对象程序设计 · 方向 2.3
 
 [实验报告（PDF）](report/Mandol.pdf) · [答辩幻灯片](presentation/Mandol.pptx) · [报告源码](report/source/Mandol.tex) · [专项测试记录](verification/test.log)
 
